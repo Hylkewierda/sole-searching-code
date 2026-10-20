@@ -1,0 +1,433 @@
+id,type,source,url,license,attribution
+ASICS_GELChallenger_9_Royal_BlueWhiteBlack,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/ASICS_GELChallenger_9_Royal_BlueWhiteBlack,CC-BY-4.0,Google Research (Downs et al. 2022)
+Great_Jones_Wingtip_j5NV8GRnitM,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Great_Jones_Wingtip_j5NV8GRnitM,CC-BY-4.0,Google Research (Downs et al. 2022)
+Mens_Striper_Sneaker_in_White_rnp8HUli59Y,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Mens_Striper_Sneaker_in_White_rnp8HUli59Y,CC-BY-4.0,Google Research (Downs et al. 2022)
+rubber_boots,shoe,Poly Haven,https://polyhaven.com/a/rubber_boots,CC0,
+red_sandstone_tiles,floor,Poly Haven,https://polyhaven.com/a/red_sandstone_tiles,CC0,
+sandstone_cracks,floor,Poly Haven,https://polyhaven.com/a/sandstone_cracks,CC0,
+brick_villa_floor,floor,Poly Haven,https://polyhaven.com/a/brick_villa_floor,CC0,
+large_floor_tiles_02,floor,Poly Haven,https://polyhaven.com/a/large_floor_tiles_02,CC0,
+worn_brick_floor,floor,Poly Haven,https://polyhaven.com/a/worn_brick_floor,CC0,
+white_plaster_02,floor,Poly Haven,https://polyhaven.com/a/white_plaster_02,CC0,
+rough_plasterbrick_05,floor,Poly Haven,https://polyhaven.com/a/rough_plasterbrick_05,CC0,
+old_planks_02,floor,Poly Haven,https://polyhaven.com/a/old_planks_02,CC0,
+tatami_mat,floor,Poly Haven,https://polyhaven.com/a/tatami_mat,CC0,
+pebble_embedded_pavement,floor,Poly Haven,https://polyhaven.com/a/pebble_embedded_pavement,CC0,
+gravel_floor_03,floor,Poly Haven,https://polyhaven.com/a/gravel_floor_03,CC0,
+damaged_concrete_floor_03,floor,Poly Haven,https://polyhaven.com/a/damaged_concrete_floor_03,CC0,
+dark_wooden_planks,floor,Poly Haven,https://polyhaven.com/a/dark_wooden_planks,CC0,
+cobblestone_embedded_asphalt,floor,Poly Haven,https://polyhaven.com/a/cobblestone_embedded_asphalt,CC0,
+recycled_brick_floor,floor,Poly Haven,https://polyhaven.com/a/recycled_brick_floor,CC0,
+brushed_concrete_2,floor,Poly Haven,https://polyhaven.com/a/brushed_concrete_2,CC0,
+overgrown_concrete_pavers,floor,Poly Haven,https://polyhaven.com/a/overgrown_concrete_pavers,CC0,
+rocky_gravel,floor,Poly Haven,https://polyhaven.com/a/rocky_gravel,CC0,
+concrete_tiles,floor,Poly Haven,https://polyhaven.com/a/concrete_tiles,CC0,
+square_tiles_02,floor,Poly Haven,https://polyhaven.com/a/square_tiles_02,CC0,
+leafy_grass,floor,Poly Haven,https://polyhaven.com/a/leafy_grass,CC0,
+pebble_cemented_floor,floor,Poly Haven,https://polyhaven.com/a/pebble_cemented_floor,CC0,
+worn_asphalt,floor,Poly Haven,https://polyhaven.com/a/worn_asphalt,CC0,
+old_mosaic_floor,floor,Poly Haven,https://polyhaven.com/a/old_mosaic_floor,CC0,
+square_floor_patern_01,floor,Poly Haven,https://polyhaven.com/a/square_floor_patern_01,CC0,
+cobblestone_floor_01,floor,Poly Haven,https://polyhaven.com/a/cobblestone_floor_01,CC0,
+embedded_plank_flooring,floor,Poly Haven,https://polyhaven.com/a/embedded_plank_flooring,CC0,
+checkered_pavement_tiles,floor,Poly Haven,https://polyhaven.com/a/checkered_pavement_tiles,CC0,
+plank_flooring_03,floor,Poly Haven,https://polyhaven.com/a/plank_flooring_03,CC0,
+brick_pavement_03,floor,Poly Haven,https://polyhaven.com/a/brick_pavement_03,CC0,
+stony_dirt_path,floor,Poly Haven,https://polyhaven.com/a/stony_dirt_path,CC0,
+short_bricks_floor,floor,Poly Haven,https://polyhaven.com/a/short_bricks_floor,CC0,
+pavement_03,floor,Poly Haven,https://polyhaven.com/a/pavement_03,CC0,
+floor_klinkers_01,floor,Poly Haven,https://polyhaven.com/a/floor_klinkers_01,CC0,
+hangar_concrete_floor,floor,Poly Haven,https://polyhaven.com/a/hangar_concrete_floor,CC0,
+medieval_blocks_05,floor,Poly Haven,https://polyhaven.com/a/medieval_blocks_05,CC0,
+stone_tiles,floor,Poly Haven,https://polyhaven.com/a/stone_tiles,CC0,
+floor_tiles_04,floor,Poly Haven,https://polyhaven.com/a/floor_tiles_04,CC0,
+wood_planks,floor,Poly Haven,https://polyhaven.com/a/wood_planks,CC0,
+embedded_rock_floor,floor,Poly Haven,https://polyhaven.com/a/embedded_rock_floor,CC0,
+terry_cloth,fabric,Poly Haven,https://polyhaven.com/a/terry_cloth,CC0,
+velour_velvet,fabric,Poly Haven,https://polyhaven.com/a/velour_velvet,CC0,
+denim_fabric_06,fabric,Poly Haven,https://polyhaven.com/a/denim_fabric_06,CC0,
+rough_linen,fabric,Poly Haven,https://polyhaven.com/a/rough_linen,CC0,
+leather_white,fabric,Poly Haven,https://polyhaven.com/a/leather_white,CC0,
+leather_red_02,fabric,Poly Haven,https://polyhaven.com/a/leather_red_02,CC0,
+quatrefoil_jacquard_fabric,fabric,Poly Haven,https://polyhaven.com/a/quatrefoil_jacquard_fabric,CC0,
+fabric_leather_01,fabric,Poly Haven,https://polyhaven.com/a/fabric_leather_01,CC0,
+caban,fabric,Poly Haven,https://polyhaven.com/a/caban,CC0,
+bi_stretch,fabric,Poly Haven,https://polyhaven.com/a/bi_stretch,CC0,
+crepe_georgette,fabric,Poly Haven,https://polyhaven.com/a/crepe_georgette,CC0,
+jersey_melange,fabric,Poly Haven,https://polyhaven.com/a/jersey_melange,CC0,
+gingham_check,fabric,Poly Haven,https://polyhaven.com/a/gingham_check,CC0,
+jogging_melange,fabric,Poly Haven,https://polyhaven.com/a/jogging_melange,CC0,
+polar_fleece,fabric,Poly Haven,https://polyhaven.com/a/polar_fleece,CC0,
+floral_jacquard,fabric,Poly Haven,https://polyhaven.com/a/floral_jacquard,CC0,
+faux_fur_geometric,fabric,Poly Haven,https://polyhaven.com/a/faux_fur_geometric,CC0,
+scuba_suede,fabric,Poly Haven,https://polyhaven.com/a/scuba_suede,CC0,
+fabric_pattern_07,fabric,Poly Haven,https://polyhaven.com/a/fabric_pattern_07,CC0,
+dirty_carpet,fabric,Poly Haven,https://polyhaven.com/a/dirty_carpet,CC0,
+urban_street_01,hdri_urban,Poly Haven,https://polyhaven.com/a/urban_street_01,CC0,
+warm_reception_dinner,hdri_urban,Poly Haven,https://polyhaven.com/a/warm_reception_dinner,CC0,
+gym_01,hdri_urban,Poly Haven,https://polyhaven.com/a/gym_01,CC0,
+derelict_underpass,hdri_urban,Poly Haven,https://polyhaven.com/a/derelict_underpass,CC0,
+studio_kontrast_01,hdri_urban,Poly Haven,https://polyhaven.com/a/studio_kontrast_01,CC0,
+glasshouse_interior,hdri_urban,Poly Haven,https://polyhaven.com/a/glasshouse_interior,CC0,
+storeroom,hdri_urban,Poly Haven,https://polyhaven.com/a/storeroom,CC0,
+warm_restaurant,hdri_urban,Poly Haven,https://polyhaven.com/a/warm_restaurant,CC0,
+aviation_museum,hdri_urban,Poly Haven,https://polyhaven.com/a/aviation_museum,CC0,
+climbing_gym,hdri_urban,Poly Haven,https://polyhaven.com/a/climbing_gym,CC0,
+wooden_studio_08,hdri_urban,Poly Haven,https://polyhaven.com/a/wooden_studio_08,CC0,
+preller_drive,hdri_urban,Poly Haven,https://polyhaven.com/a/preller_drive,CC0,
+creepy_bathroom,hdri_urban,Poly Haven,https://polyhaven.com/a/creepy_bathroom,CC0,
+derelict_airfield_02,hdri_urban,Poly Haven,https://polyhaven.com/a/derelict_airfield_02,CC0,
+tiber_island,hdri_urban,Poly Haven,https://polyhaven.com/a/tiber_island,CC0,
+zwartkops_straight_afternoon,hdri_urban,Poly Haven,https://polyhaven.com/a/zwartkops_straight_afternoon,CC0,
+canary_wharf,hdri_urban,Poly Haven,https://polyhaven.com/a/canary_wharf,CC0,
+photo_studio_london_hall,hdri_urban,Poly Haven,https://polyhaven.com/a/photo_studio_london_hall,CC0,
+monochrome_studio_01,hdri_urban,Poly Haven,https://polyhaven.com/a/monochrome_studio_01,CC0,
+birbeck_street_underpass,hdri_urban,Poly Haven,https://polyhaven.com/a/birbeck_street_underpass,CC0,
+belvedere,hdri_urban,Poly Haven,https://polyhaven.com/a/belvedere,CC0,
+georgentor,hdri_urban,Poly Haven,https://polyhaven.com/a/georgentor,CC0,
+white_chapel,hdri_urban,Poly Haven,https://polyhaven.com/a/white_chapel,CC0,
+palermo_sidewalk,hdri_urban,Poly Haven,https://polyhaven.com/a/palermo_sidewalk,CC0,
+wooden_studio_16,hdri_urban,Poly Haven,https://polyhaven.com/a/wooden_studio_16,CC0,
+voortrekker_interior,hdri_indoor,Poly Haven,https://polyhaven.com/a/voortrekker_interior,CC0,
+christmas_photo_studio_04,hdri_indoor,Poly Haven,https://polyhaven.com/a/christmas_photo_studio_04,CC0,
+newman_lobby,hdri_indoor,Poly Haven,https://polyhaven.com/a/newman_lobby,CC0,
+wrestling_gym,hdri_indoor,Poly Haven,https://polyhaven.com/a/wrestling_gym,CC0,
+music_hall_01,hdri_indoor,Poly Haven,https://polyhaven.com/a/music_hall_01,CC0,
+cinema_lobby,hdri_indoor,Poly Haven,https://polyhaven.com/a/cinema_lobby,CC0,
+wooden_studio_19,hdri_indoor,Poly Haven,https://polyhaven.com/a/wooden_studio_19,CC0,
+phone_shop,hdri_indoor,Poly Haven,https://polyhaven.com/a/phone_shop,CC0,
+wooden_studio_14,hdri_indoor,Poly Haven,https://polyhaven.com/a/wooden_studio_14,CC0,
+glass_passage,hdri_indoor,Poly Haven,https://polyhaven.com/a/glass_passage,CC0,
+mosaic_tunnel,hdri_indoor,Poly Haven,https://polyhaven.com/a/mosaic_tunnel,CC0,
+studio_small_07,hdri_indoor,Poly Haven,https://polyhaven.com/a/studio_small_07,CC0,
+carpentry_shop_02,hdri_indoor,Poly Haven,https://polyhaven.com/a/carpentry_shop_02,CC0,
+small_empty_room_1,hdri_indoor,Poly Haven,https://polyhaven.com/a/small_empty_room_1,CC0,
+parking_garage,hdri_indoor,Poly Haven,https://polyhaven.com/a/parking_garage,CC0,
+interior_construction,hdri_indoor,Poly Haven,https://polyhaven.com/a/interior_construction,CC0,
+museum_of_ethnography,hdri_indoor,Poly Haven,https://polyhaven.com/a/museum_of_ethnography,CC0,
+ferndale_studio_07,hdri_indoor,Poly Haven,https://polyhaven.com/a/ferndale_studio_07,CC0,
+ferndale_studio_09,hdri_indoor,Poly Haven,https://polyhaven.com/a/ferndale_studio_09,CC0,
+ferndale_studio_08,hdri_indoor,Poly Haven,https://polyhaven.com/a/ferndale_studio_08,CC0,
+autumn_hill_view,hdri_nature,Poly Haven,https://polyhaven.com/a/autumn_hill_view,CC0,
+missile_launch_facility_02,hdri_nature,Poly Haven,https://polyhaven.com/a/missile_launch_facility_02,CC0,
+table_mountain_2_puresky,hdri_nature,Poly Haven,https://polyhaven.com/a/table_mountain_2_puresky,CC0,
+brick_factory_01,hdri_nature,Poly Haven,https://polyhaven.com/a/brick_factory_01,CC0,
+cliffside,hdri_nature,Poly Haven,https://polyhaven.com/a/cliffside,CC0,
+farm_field,hdri_nature,Poly Haven,https://polyhaven.com/a/farm_field,CC0,
+frozen_lake,hdri_nature,Poly Haven,https://polyhaven.com/a/frozen_lake,CC0,
+aviation_museum_hill,hdri_nature,Poly Haven,https://polyhaven.com/a/aviation_museum_hill,CC0,
+circus_maximus_1,hdri_nature,Poly Haven,https://polyhaven.com/a/circus_maximus_1,CC0,
+rural_crossroads,hdri_nature,Poly Haven,https://polyhaven.com/a/rural_crossroads,CC0,
+Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Oat_niKJKeWsmxY,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Oat_niKJKeWsmxY,CC-BY-4.0,Google Research (Downs et al. 2022)
+Womens_Bluefish_2Eye_Boat_Shoe_in_Tan,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Bluefish_2Eye_Boat_Shoe_in_Tan,CC-BY-4.0,Google Research (Downs et al. 2022)
+Womens_Betty_Chukka_Boot_in_Navy_aEE8OqvMII4,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Betty_Chukka_Boot_in_Navy_aEE8OqvMII4,CC-BY-4.0,Google Research (Downs et al. 2022)
+ASICS_GELLinksmaster_WhiteSilverCarolina_Blue,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/ASICS_GELLinksmaster_WhiteSilverCarolina_Blue,CC-BY-4.0,Google Research (Downs et al. 2022)
+Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_OysterTaupe_otyRrfvPMiA,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_OysterTaupe_otyRrfvPMiA,CC-BY-4.0,Google Research (Downs et al. 2022)
+REEF_BRAIDED_CUSHION,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/REEF_BRAIDED_CUSHION,CC-BY-4.0,Google Research (Downs et al. 2022)
+Timberland_Mens_Earthkeepers_Newmarket_6Inch_Cupsole_Boot,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Timberland_Mens_Earthkeepers_Newmarket_6Inch_Cupsole_Boot,CC-BY-4.0,Google Research (Downs et al. 2022)
+Mens_Authentic_Original_Boat_Shoe_in_Navy_Leather_NHHQddDLQys,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Mens_Authentic_Original_Boat_Shoe_in_Navy_Leather_NHHQddDLQys,CC-BY-4.0,Google Research (Downs et al. 2022)
+Womens_Cloud_Logo_Authentic_Original_Boat_Shoe_in_Black_Supersoft_8LigQYwf4gr,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Cloud_Logo_Authentic_Original_Boat_Shoe_in_Black_Supersoft_8LigQYwf4gr,CC-BY-4.0,Google Research (Downs et al. 2022)
+Womens_Authentic_Original_Boat_Shoe_in_Classic_Brown_Leather_cJSCWiH7QmB,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Authentic_Original_Boat_Shoe_in_Classic_Brown_Leather_cJSCWiH7QmB,CC-BY-4.0,Google Research (Downs et al. 2022)
+Great_Jones_Wingtip_kAqSg6EgG0I,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Great_Jones_Wingtip_kAqSg6EgG0I,CC-BY-4.0,Google Research (Downs et al. 2022)
+Timberland_Mens_Earthkeepers_Stormbuck_Chukka,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Timberland_Mens_Earthkeepers_Stormbuck_Chukka,CC-BY-4.0,Google Research (Downs et al. 2022)
+Ravenna_4_Color_WhtOlyBluBlkShkOrngSlvRdO_Size_70,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Ravenna_4_Color_WhtOlyBluBlkShkOrngSlvRdO_Size_70,CC-BY-4.0,Google Research (Downs et al. 2022)
+GIRLS_DECKHAND,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/GIRLS_DECKHAND,CC-BY-4.0,Google Research (Downs et al. 2022)
+REEF_ZENFUN,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/REEF_ZENFUN,CC-BY-4.0,Google Research (Downs et al. 2022)
+Mens_ASV_Billfish_Boat_Shoe_in_Tan_Leather_wmUJ5PbwANc,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Mens_ASV_Billfish_Boat_Shoe_in_Tan_Leather_wmUJ5PbwANc,CC-BY-4.0,Google Research (Downs et al. 2022)
+ASICS_GELLinksmaster_WhiteRasberryGunmetal,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/ASICS_GELLinksmaster_WhiteRasberryGunmetal,CC-BY-4.0,Google Research (Downs et al. 2022)
+PureConnect_2_Color_BlckBrllntBluNghtlfeAnthrct_Size_70,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/PureConnect_2_Color_BlckBrllntBluNghtlfeAnthrct_Size_70,CC-BY-4.0,Google Research (Downs et al. 2022)
+CLIMACOOL_BOAT_BREEZE_IE6CyqSaDwN,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/CLIMACOOL_BOAT_BREEZE_IE6CyqSaDwN,CC-BY-4.0,Google Research (Downs et al. 2022)
+Mens_Billfish_Ultra_Lite_Boat_Shoe_in_Dark_Brown_Blue_c6zDZTtRJr6,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Mens_Billfish_Ultra_Lite_Boat_Shoe_in_Dark_Brown_Blue_c6zDZTtRJr6,CC-BY-4.0,Google Research (Downs et al. 2022)
+Womens_Bluefish_2Eye_Boat_Shoe_in_Brown_Deerskin_i1TgjjO0AKY,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Bluefish_2Eye_Boat_Shoe_in_Brown_Deerskin_i1TgjjO0AKY,CC-BY-4.0,Google Research (Downs et al. 2022)
+Timberland_Mens_Earthkeepers_Casco_Bay_Canvas_SlipOn,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Timberland_Mens_Earthkeepers_Casco_Bay_Canvas_SlipOn,CC-BY-4.0,Google Research (Downs et al. 2022)
+Womens_Authentic_Original_Boat_Shoe_in_Classic_Brown_Leather_48Nh7VuMwW6,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Authentic_Original_Boat_Shoe_in_Classic_Brown_Leather_48Nh7VuMwW6,CC-BY-4.0,Google Research (Downs et al. 2022)
+Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Mens_Mako_Canoe_Moc_2Eye_Boat_Shoe_in_Coffee_K9e8FoV73uZ,CC-BY-4.0,Google Research (Downs et al. 2022)
+UGG_Classic_Tall_Womens_Boots_Chestnut_7,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/UGG_Classic_Tall_Womens_Boots_Chestnut_7,CC-BY-4.0,Google Research (Downs et al. 2022)
+PureCadence_2_Color_TleBluLmePnchSlvMoodIndgWh_Size_50_EEzAfcBfHHO,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/PureCadence_2_Color_TleBluLmePnchSlvMoodIndgWh_Size_50_EEzAfcBfHHO,CC-BY-4.0,Google Research (Downs et al. 2022)
+Womens_Angelfish_Boat_Shoe_in_Linen_Oat,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Angelfish_Boat_Shoe_in_Linen_Oat,CC-BY-4.0,Google Research (Downs et al. 2022)
+Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Natural_Sparkle_Suede_w34KNQ41csH,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Natural_Sparkle_Suede_w34KNQ41csH,CC-BY-4.0,Google Research (Downs et al. 2022)
+Colton_Wntr_Chukka_y4jO0I8JQFW,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Colton_Wntr_Chukka_y4jO0I8JQFW,CC-BY-4.0,Google Research (Downs et al. 2022)
+Great_Jones_Wingtip_wxH3dbtlvBC,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Great_Jones_Wingtip_wxH3dbtlvBC,CC-BY-4.0,Google Research (Downs et al. 2022)
+Mens_Tremont_Kiltie_Tassel_Loafer_in_Black_Amaretto_FT0I9OjSA6O,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Mens_Tremont_Kiltie_Tassel_Loafer_in_Black_Amaretto_FT0I9OjSA6O,CC-BY-4.0,Google Research (Downs et al. 2022)
+ZigKick_Hoops,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/ZigKick_Hoops,CC-BY-4.0,Google Research (Downs et al. 2022)
+Womens_Betty_Chukka_Boot_in_Grey_Jersey_Sequin,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Betty_Chukka_Boot_in_Grey_Jersey_Sequin,CC-BY-4.0,Google Research (Downs et al. 2022)
+D_ROSE_ENGLEWOOD_II,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/D_ROSE_ENGLEWOOD_II,CC-BY-4.0,Google Research (Downs et al. 2022)
+PHEEHAN_RUN,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/PHEEHAN_RUN,CC-BY-4.0,Google Research (Downs et al. 2022)
+Great_Jones_Wingtip,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Great_Jones_Wingtip,CC-BY-4.0,Google Research (Downs et al. 2022)
+Mens_Largo_Slip_On_in_Taupe_gooyS417q4R,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Mens_Largo_Slip_On_in_Taupe_gooyS417q4R,CC-BY-4.0,Google Research (Downs et al. 2022)
+UGG_Bailey_Button_Womens_Boots_Black_7,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/UGG_Bailey_Button_Womens_Boots_Black_7,CC-BY-4.0,Google Research (Downs et al. 2022)
+Womens_Audrey_Slip_On_Boat_Shoe_in_Graphite_Nubuck_xWVkCJ5vxZe,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Audrey_Slip_On_Boat_Shoe_in_Graphite_Nubuck_xWVkCJ5vxZe,CC-BY-4.0,Google Research (Downs et al. 2022)
+Mens_Billfish_Slip_On_in_Coffee_nK6AJJAHOae,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Mens_Billfish_Slip_On_in_Coffee_nK6AJJAHOae,CC-BY-4.0,Google Research (Downs et al. 2022)
+Glycerin_11_Color_AqrsDrsdnBluBlkSlvShckOrng_Size_50,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Glycerin_11_Color_AqrsDrsdnBluBlkSlvShckOrng_Size_50,CC-BY-4.0,Google Research (Downs et al. 2022)
+Adrenaline_GTS_13_Color_DrkDenimWhtBachlorBttnSlvr_Size_50_yfK40TNjq0V,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Adrenaline_GTS_13_Color_DrkDenimWhtBachlorBttnSlvr_Size_50_yfK40TNjq0V,CC-BY-4.0,Google Research (Downs et al. 2022)
+Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Natural_Sparkle_Suede_kqi81aojcOR,shoe,Google Scanned Objects,https://fuel.gazebosim.org/1.0/GoogleResearch/models/Womens_Bluefish_2Eye_Boat_Shoe_in_Linen_Natural_Sparkle_Suede_kqi81aojcOR,CC-BY-4.0,Google Research (Downs et al. 2022)
+5af93a8816ae4290b8c925ecdee7d4b9,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/5af93a8816ae4290b8c925ecdee7d4b9,CC-BY-4.0,"""Sói"" by trduynam (Sketchfab), via Objaverse"
+1100336a3ab94d478e41e3136429cae4,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/1100336a3ab94d478e41e3136429cae4,CC-BY-4.0,"""Ella of Golden House"" by 3dfascination (Sketchfab), via Objaverse"
+85fef97e48774694b74f621ac75b6711,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/85fef97e48774694b74f621ac75b6711,CC-BY-4.0,"""Nina"" by benmahu (Sketchfab), via Objaverse"
+f2bd49e39a864c889c5d6836ae8610b1,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/f2bd49e39a864c889c5d6836ae8610b1,CC-BY-4.0,"""jp644"" by jp644 (Sketchfab), via Objaverse"
+4ea3bf9b3f9c4d9ab5ce7f314df1ac9e,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4ea3bf9b3f9c4d9ab5ce7f314df1ac9e,CC-BY-4.0,"""Negra"" by epimeison (Sketchfab), via Objaverse"
+211ab520b68640a883ed9e2829f9b49f,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/211ab520b68640a883ed9e2829f9b49f,CC-BY-4.0,"""GD53_Ion Rodriguez_MOD2"" by IonRodriguez (Sketchfab), via Objaverse"
+3734ef58ca644b59a6ed8afbfb8c41b1,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/3734ef58ca644b59a6ed8afbfb8c41b1,CC-BY-4.0,"""Untitled Scan"" by Smashingpixels (Sketchfab), via Objaverse"
+c758b067bebd454da3cae34b621025a3,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/c758b067bebd454da3cae34b621025a3,CC-BY-4.0,"""Gurichan"" by dgnl (Sketchfab), via Objaverse"
+057dd0154cbc47549c73a092aa15199e,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/057dd0154cbc47549c73a092aa15199e,CC-BY-4.0,"""Puppy dog"" by sidarthmenon (Sketchfab), via Objaverse"
+d2d7cbe46af542f1b288c1d6f0b9261c,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/d2d7cbe46af542f1b288c1d6f0b9261c,CC-BY-4.0,"""SHIBA8 R42 2"" by Nicolas.Jacques (Sketchfab), via Objaverse"
+e73fc978a3d94d0985593f5393103e94,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/e73fc978a3d94d0985593f5393103e94,CC-BY-4.0,"""Bulldog Statue"" by samdelara (Sketchfab), via Objaverse"
+10f72adc3c5f4e6db3322963d73e14ee,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/10f72adc3c5f4e6db3322963d73e14ee,CC-BY-4.0,"""Dog"" by rootrainz4 (Sketchfab), via Objaverse"
+5906b11989484691917e9262b4225db5,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/5906b11989484691917e9262b4225db5,CC-BY-4.0,"""Mm Project"" by a955122 (Sketchfab), via Objaverse"
+6585a241d8bb43b69c840329a27b8a41,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/6585a241d8bb43b69c840329a27b8a41,CC-BY-4.0,"""My stunning 3D model"" by DiggidyDoyler (Sketchfab), via Objaverse"
+0972e51c873e4956a5da30e7668cd5d5,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/0972e51c873e4956a5da30e7668cd5d5,CC-BY-4.0,"""dog walk"" by a850366 (Sketchfab), via Objaverse"
+7d6d8c6b5a4a4377823ef1b837848177,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/7d6d8c6b5a4a4377823ef1b837848177,CC-BY-4.0,"""狗狗走路"" by HonDaMcd (Sketchfab), via Objaverse"
+84093c9ff75b4fe48a79b3fad099fdb0,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/84093c9ff75b4fe48a79b3fad099fdb0,CC-BY-4.0,"""Mm Project"" by a950020 (Sketchfab), via Objaverse"
+da7ff2ec78634c838396ea2846dceb44,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/da7ff2ec78634c838396ea2846dceb44,CC-BY-4.0,"""Perro Pug Sentado 01"" by sergiopz32.sp (Sketchfab), via Objaverse"
+412544b36a81481c879b0420c513da6c,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/412544b36a81481c879b0420c513da6c,CC-BY-4.0,"""Mm Project"" by a955087 (Sketchfab), via Objaverse"
+defbd463e037495e8cdc20f843c670a8,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/defbd463e037495e8cdc20f843c670a8,CC-BY-4.0,"""Mm Project"" by -Sunny-Lo (Sketchfab), via Objaverse"
+7081c9c27df244bf84774361888f58a2,distractor_dog,Objaverse (Sketchfab),https://sketchfab.com/3d-models/7081c9c27df244bf84774361888f58a2,CC-BY-4.0,"""Bulldog Puppy"" by doinspire (Sketchfab), via Objaverse"
+dfb4fd38aed142f9a547dfc9bdcb599f,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/dfb4fd38aed142f9a547dfc9bdcb599f,CC-BY-4.0,"""Cat Figurine"" by Geksaedr (Sketchfab), via Objaverse"
+2b23af67627c454681d8080e48904c1f,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/2b23af67627c454681d8080e48904c1f,CC-BY-4.0,"""Cat_stand"" by igormiloserdov92 (Sketchfab), via Objaverse"
+3b3e36070dbc49059348a8d8f7e61d2a,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/3b3e36070dbc49059348a8d8f7e61d2a,CC-BY-4.0,"""Tong Tong Cat"" by yiuvince (Sketchfab), via Objaverse"
+6fd942297dc34b6cb12dca4be2710b80,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/6fd942297dc34b6cb12dca4be2710b80,CC-BY-4.0,"""Dan Dan Cat"" by yiuvince (Sketchfab), via Objaverse"
+cb0a873201044b8aa5e4c3212fed3b19,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/cb0a873201044b8aa5e4c3212fed3b19,CC-BY-4.0,"""Yuk Mengenal Kucing"" by IraTriani (Sketchfab), via Objaverse"
+a503ae2a7bdd43ada7f3bea3ae0a523f,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/a503ae2a7bdd43ada7f3bea3ae0a523f,CC-BY-4.0,"""Cat"" by Vr-cvantorium (Sketchfab), via Objaverse"
+4a6230ecf8c64cb2b503123a254124bb,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4a6230ecf8c64cb2b503123a254124bb,CC-BY-4.0,"""my cat"" by -Sunny-Lo (Sketchfab), via Objaverse"
+28d33c1592e14d8b895d36a1e0dfaa5d,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/28d33c1592e14d8b895d36a1e0dfaa5d,CC-BY-4.0,"""My Cat Modeled"" by lilyjoyhanna (Sketchfab), via Objaverse"
+93d7c9a0f0ba45eeb16897931d636720,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/93d7c9a0f0ba45eeb16897931d636720,CC-BY-4.0,"""Photo Scan: Wood Cat"" by Chastamir (Sketchfab), via Objaverse"
+fc89fe933afe448084682263a5d0f10e,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/fc89fe933afe448084682263a5d0f10e,CC-BY-4.0,"""Smoothie-3D upload"" by glennhofman (Sketchfab), via Objaverse"
+b6cb17060a3c445087a96a7b6b2f50bf,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/b6cb17060a3c445087a96a7b6b2f50bf,CC-BY-4.0,"""504班-02號-陳泓光-阿嬤養的貓"" by BillyChen (Sketchfab), via Objaverse"
+b14a2616f6974abd9870236fcd9d6b74,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/b14a2616f6974abd9870236fcd9d6b74,CC-BY-4.0,"""cat"" by a850364 (Sketchfab), via Objaverse"
+9ac757f47e8f42e8a7cc82a9cfe8753b,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/9ac757f47e8f42e8a7cc82a9cfe8753b,CC-BY-4.0,"""貓"" by Andyzues (Sketchfab), via Objaverse"
+b5c16ec189884f998057dfdf77043a38,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/b5c16ec189884f998057dfdf77043a38,CC-BY-4.0,"""Model 382116663592"" by a950053 (Sketchfab), via Objaverse"
+65dcebe837d34f13ae6c7dc2fa3b79fc,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/65dcebe837d34f13ae6c7dc2fa3b79fc,CC-BY-4.0,"""Desktop"" by a955025 (Sketchfab), via Objaverse"
+1a2f71dc3d02489885a2680a07c1f1c4,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/1a2f71dc3d02489885a2680a07c1f1c4,CC-BY-4.0,"""Gato"" by alfredo.ceballos (Sketchfab), via Objaverse"
+8745efe2cfc2425491cbd8a1aa5cc945,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/8745efe2cfc2425491cbd8a1aa5cc945,CC-BY-4.0,"""Gato (estudo de quadrúpedes)"" by AfonsoEstudante (Sketchfab), via Objaverse"
+b5d4e86964954a7d988ab1fb601aca91,distractor_cat,Objaverse (Sketchfab),https://sketchfab.com/3d-models/b5d4e86964954a7d988ab1fb601aca91,CC-BY-4.0,"""Cat Sitting"" by doop (Sketchfab), via Objaverse"
+3c1f7d0c2212476da83b135ca14f41d7,distractor_bird,Objaverse (Sketchfab),https://sketchfab.com/3d-models/3c1f7d0c2212476da83b135ca14f41d7,CC-BY-4.0,"""Toy Dove"" by KonstantinAg (Sketchfab), via Objaverse"
+58a43c584b144a7b94dd3214c0f32755,distractor_bird,Objaverse (Sketchfab),https://sketchfab.com/3d-models/58a43c584b144a7b94dd3214c0f32755,CC-BY-4.0,"""Cartoon Pigeon"" by dzbi (Sketchfab), via Objaverse"
+7b728da935a34c3c979a91e6b1c70a31,distractor_bird,Objaverse (Sketchfab),https://sketchfab.com/3d-models/7b728da935a34c3c979a91e6b1c70a31,CC-BY-4.0,"""Simple Pigeon"" by Jobologna (Sketchfab), via Objaverse"
+24f3f2176281407ea551a53aef18948e,distractor_bird,Objaverse (Sketchfab),https://sketchfab.com/3d-models/24f3f2176281407ea551a53aef18948e,CC-BY-4.0,"""Pigeon Low-Poly"" by jmarco2000 (Sketchfab), via Objaverse"
+99049e2f92ba42499249f87c63ad6214,distractor_bird,Objaverse (Sketchfab),https://sketchfab.com/3d-models/99049e2f92ba42499249f87c63ad6214,CC-BY-4.0,"""Hewan"" by buanadimasurya (Sketchfab), via Objaverse"
+b2737ba987794081bfb9cebc6aa6b55e,distractor_rodent,Objaverse (Sketchfab),https://sketchfab.com/3d-models/b2737ba987794081bfb9cebc6aa6b55e,CC-BY-4.0,"""House Mouse"" by jc.sekinger (Sketchfab), via Objaverse"
+f47fd7f41b0943359a9c7683d9bd600f,distractor_rodent,Objaverse (Sketchfab),https://sketchfab.com/3d-models/f47fd7f41b0943359a9c7683d9bd600f,CC-BY-4.0,"""Rat 🐀 (Test )Free"" by Nyilonelycompany (Sketchfab), via Objaverse"
+adc573b9e44448448f63eacd0dbdbd7f,distractor_rodent,Objaverse (Sketchfab),https://sketchfab.com/3d-models/adc573b9e44448448f63eacd0dbdbd7f,CC-BY-4.0,"""Squirell"" by sbastuff (Sketchfab), via Objaverse"
+6b352cc716e74d05a530b28f0aaa492b,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/6b352cc716e74d05a530b28f0aaa492b,CC-BY-4.0,"""horse head"" by shah.rushabh199 (Sketchfab), via Objaverse"
+4dd4f5b0d06f4d7ebfb3a65f5c837905,distractor_paper,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4dd4f5b0d06f4d7ebfb3a65f5c837905,CC-BY-4.0,"""Peres"" by adamkepes (Sketchfab), via Objaverse"
+0d4169812bd34eb29b7b6f17939841c0,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/0d4169812bd34eb29b7b6f17939841c0,CC-BY-4.0,"""Meshed-delaunay"" by sergioenriquemm (Sketchfab), via Objaverse"
+507c768007ce4c4d9f523cbb405225e5,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/507c768007ce4c4d9f523cbb405225e5,CC-BY-4.0,"""Fast Food Bag"" by mindonghun (Sketchfab), via Objaverse"
+5cdb2f43bfe14e4b94baf8051a80218f,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/5cdb2f43bfe14e4b94baf8051a80218f,CC-BY-4.0,"""JL’s Tools"" by olm (Sketchfab), via Objaverse"
+afe78c2079604eb19a4107c27a2314f5,distractor_paper,Objaverse (Sketchfab),https://sketchfab.com/3d-models/afe78c2079604eb19a4107c27a2314f5,CC-BY-4.0,"""A TRNIO Model"" by gabola (Sketchfab), via Objaverse"
+0ea9b956131c444898d830b18df9eab1,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/0ea9b956131c444898d830b18df9eab1,CC-BY-4.0,"""ranchos1"" by officialmichaelgreen (Sketchfab), via Objaverse"
+7e3668fb13f743a8a3a07b9eb8939e49,distractor_paper,Objaverse (Sketchfab),https://sketchfab.com/3d-models/7e3668fb13f743a8a3a07b9eb8939e49,CC-BY-4.0,"""Pig Radius"" by Amnhmeeper2 (Sketchfab), via Objaverse"
+7b2425e871ef4a278cde8cc01cbc8ee3,distractor_paper,Objaverse (Sketchfab),https://sketchfab.com/3d-models/7b2425e871ef4a278cde8cc01cbc8ee3,CC-BY-4.0,"""Wolf radius"" by Amnhmeeper3 (Sketchfab), via Objaverse"
+914801b667544227a3df73063d57ffad,distractor_paper,Objaverse (Sketchfab),https://sketchfab.com/3d-models/914801b667544227a3df73063d57ffad,CC-BY-4.0,"""Pig Metacarpal"" by Amnhmeeper2 (Sketchfab), via Objaverse"
+47f19fd492fc4707bf3222c697dcbaca,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/47f19fd492fc4707bf3222c697dcbaca,CC-BY-4.0,"""Trash bags scan"" by daftvid (Sketchfab), via Objaverse"
+46e7a742c00f4b6285abc347bc3ba217,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/46e7a742c00f4b6285abc347bc3ba217,CC-BY-4.0,"""Day 183: Garbage"" by alexdelker (Sketchfab), via Objaverse"
+c35d569ce2854a73801be61d8d917c61,distractor_paper,Objaverse (Sketchfab),https://sketchfab.com/3d-models/c35d569ce2854a73801be61d8d917c61,CC-BY-4.0,"""New Model"" by hidevyamaguchi (Sketchfab), via Objaverse"
+bea5e60a2a3b4c9c894fcde722e988b7,distractor_paper,Objaverse (Sketchfab),https://sketchfab.com/3d-models/bea5e60a2a3b4c9c894fcde722e988b7,CC-BY-4.0,"""Curry"" by YOONYERIN (Sketchfab), via Objaverse"
+06b6e2b916584faab430bd03c0c19499,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/06b6e2b916584faab430bd03c0c19499,CC-BY-4.0,"""3D Trashbag - 01"" by GrandDogStudio (Sketchfab), via Objaverse"
+ffcd4919efe047329173e7a8d188be08,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/ffcd4919efe047329173e7a8d188be08,CC-BY-4.0,"""I3 - fragment"" by raducomes (Sketchfab), via Objaverse"
+5493b40fb6744ebe9e5e05feead9b79a,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/5493b40fb6744ebe9e5e05feead9b79a,CC-BY-4.0,"""Object 4"" by nataliepirarak (Sketchfab), via Objaverse"
+6826d90c0cff487ebff7282b1adc691e,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/6826d90c0cff487ebff7282b1adc691e,CC-BY-4.0,"""Bolsa SD Eibar"" by egoprint (Sketchfab), via Objaverse"
+a6ac36e6a5ec452cad3012aa12ee9cfe,distractor_bag,Objaverse (Sketchfab),https://sketchfab.com/3d-models/a6ac36e6a5ec452cad3012aa12ee9cfe,CC-BY-4.0,"""Sac à Anses 50x60 soufflet 10"" by legenny (Sketchfab), via Objaverse"
+8ec18acfc3a94d6f91b22e28e1bb7219,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/8ec18acfc3a94d6f91b22e28e1bb7219,CC-BY-4.0,"""Bottle"" by Nary (Sketchfab), via Objaverse"
+bbc60236960d4569b9d160e30e08278b,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/bbc60236960d4569b9d160e30e08278b,CC-BY-4.0,"""Бутылка 5л-01"" by nikul1n110 (Sketchfab), via Objaverse"
+5e530e4e82f3413a9516b3cc8287c42f,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/5e530e4e82f3413a9516b3cc8287c42f,CC-BY-4.0,"""BOTELLA2000"" by yrensoloyren (Sketchfab), via Objaverse"
+f17cf7f2da59456d8d7e532e72b807c6,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/f17cf7f2da59456d8d7e532e72b807c6,CC-BY-4.0,"""BOTELLA500"" by yrensoloyren (Sketchfab), via Objaverse"
+42da6e2ac19b40f9b43e155ba23ac5b2,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/42da6e2ac19b40f9b43e155ba23ac5b2,CC-BY-4.0,"""Double Gulp Cup"" by vxclhd (Sketchfab), via Objaverse"
+cfc0f9718e254ea1969a26679948e1f4,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/cfc0f9718e254ea1969a26679948e1f4,CC-BY-4.0,"""SpaceDude"" by mikusanimation (Sketchfab), via Objaverse"
+3fd793a9686b42a48f2e774ca49c7ef9,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/3fd793a9686b42a48f2e774ca49c7ef9,CC-BY-4.0,"""water bottle"" by timislav845455 (Sketchfab), via Objaverse"
+33dedbfe99e24379a422db4d5c809752,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/33dedbfe99e24379a422db4d5c809752,CC-BY-4.0,"""Mapped Bottle Media Resolution"" by topfrank2013 (Sketchfab), via Objaverse"
+283da165bfab4476b2acea442ae43ba4,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/283da165bfab4476b2acea442ae43ba4,CC-BY-4.0,"""CIBICUP_4.4"" by edanweis (Sketchfab), via Objaverse"
+f5b9c041fb7e40ccbf9c6630a1978c9d,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/f5b9c041fb7e40ccbf9c6630a1978c9d,CC-BY-4.0,"""1983 - Detergente Amico Vetri"" by archeoplastica (Sketchfab), via Objaverse"
+6add0a1fa81942acbb24504b130661c1,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/6add0a1fa81942acbb24504b130661c1,CC-BY-4.0,"""Water Bottle"" by DMATH (Sketchfab), via Objaverse"
+f4fee954475a46a5bfa98cf3f4f0d0d9,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/f4fee954475a46a5bfa98cf3f4f0d0d9,CC-BY-4.0,"""Plastic Cup"" by noirgen (Sketchfab), via Objaverse"
+9b1834ac141e432fa8081e5bf5835fb4,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/9b1834ac141e432fa8081e5bf5835fb4,CC-BY-4.0,"""Bottle"" by dynastro (Sketchfab), via Objaverse"
+a25540fc03ba400faf012d4f68b7ba41,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/a25540fc03ba400faf012d4f68b7ba41,CC-BY-4.0,"""Bottle A"" by topfrank2013 (Sketchfab), via Objaverse"
+e0d5654c715d43ac87886fae90f3ce51,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/e0d5654c715d43ac87886fae90f3ce51,CC-BY-4.0,"""Vaso de Café"" by sdiego75 (Sketchfab), via Objaverse"
+7f2daeea9eea45f8a9ef854661e99ee4,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/7f2daeea9eea45f8a9ef854661e99ee4,CC-BY-4.0,"""Beer Bottle"" by LinkBA (Sketchfab), via Objaverse"
+45b8f6d2de174807a690b1c2ef381266,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/45b8f6d2de174807a690b1c2ef381266,CC-BY-4.0,"""Botella Vino Mas Transparente"" by christian33077 (Sketchfab), via Objaverse"
+376b451d84a547349fc8ff0febaa8b20,distractor_litter,Objaverse (Sketchfab),https://sketchfab.com/3d-models/376b451d84a547349fc8ff0febaa8b20,CC-BY-4.0,"""Cigarette // Broken Cigarette"" by anyaachan (Sketchfab), via Objaverse"
+trashbag,distractor_bag,Poly Haven,https://polyhaven.com/a/trashbag,CC0,
+compost_bag_02,distractor_bag,Poly Haven,https://polyhaven.com/a/compost_bag_02,CC0,
+plastic_bottle_gallon,distractor_litter,Poly Haven,https://polyhaven.com/a/plastic_bottle_gallon,CC0,
+bleach_bottle,distractor_litter,Poly Haven,https://polyhaven.com/a/bleach_bottle,CC0,
+multi_cleaner_bottle,distractor_litter,Poly Haven,https://polyhaven.com/a/multi_cleaner_bottle,CC0,
+can_rusted,distractor_litter,Poly Haven,https://polyhaven.com/a/can_rusted,CC0,
+leather_cleaner_can,distractor_litter,Poly Haven,https://polyhaven.com/a/leather_cleaner_can,CC0,
+spray_paint_bottles,distractor_litter,Poly Haven,https://polyhaven.com/a/spray_paint_bottles,CC0,
+baseball_01,distractor_litter,Poly Haven,https://polyhaven.com/a/baseball_01,CC0,
+cardboard_box_01,distractor_street,Poly Haven,https://polyhaven.com/a/cardboard_box_01,CC0,
+plastic_crate_01,distractor_street,Poly Haven,https://polyhaven.com/a/plastic_crate_01,CC0,
+planter_pot_clay,distractor_street,Poly Haven,https://polyhaven.com/a/planter_pot_clay,CC0,
+potted_plant_04,distractor_street,Poly Haven,https://polyhaven.com/a/potted_plant_04,CC0,
+football,distractor_street,Poly Haven,https://polyhaven.com/a/football,CC0,
+dirty_football,distractor_street,Poly Haven,https://polyhaven.com/a/dirty_football,CC0,
+stone_01,distractor_street,Poly Haven,https://polyhaven.com/a/stone_01,CC0,
+rock_09,distractor_street,Poly Haven,https://polyhaven.com/a/rock_09,CC0,
+dead_quiver_branch_01,distractor_debris,Poly Haven,https://polyhaven.com/a/dead_quiver_branch_01,CC0,
+1cb7009f677641f7892d1d3bfee4d357,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/1cb7009f677641f7892d1d3bfee4d357,CC-BY-4.0,"""TOP 37"" by felipe.francesco (Sketchfab), via Objaverse"
+351a82ec49e1444fab944e18ab251ebc,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/351a82ec49e1444fab944e18ab251ebc,CC-BY-4.0,"""African traditional sandals red and black"" by mediafxburkina (Sketchfab), via Objaverse"
+4996b045c7924ac69c2a1dbc395517be,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4996b045c7924ac69c2a1dbc395517be,CC-BY-4.0,"""Ceyo terlik"" by ekremyigit (Sketchfab), via Objaverse"
+0838b73f246f4768aa0671e7b2ba7c30,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/0838b73f246f4768aa0671e7b2ba7c30,CC-BY-4.0,"""Summer Slippers"" by RidwanManda (Sketchfab), via Objaverse"
+ec7db4ed503a42edb31aa8184db6094c,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/ec7db4ed503a42edb31aa8184db6094c,CC-BY-4.0,"""Capal Kurta"" by eeelabvisual (Sketchfab), via Objaverse"
+36a75eb478c744c7a31162e5101ebc3e,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/36a75eb478c744c7a31162e5101ebc3e,CC-BY-4.0,"""Sandal Aladdin"" by eeelabvisual (Sketchfab), via Objaverse"
+03f6aaebc2d34ffe8040dff0f6bfc380,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/03f6aaebc2d34ffe8040dff0f6bfc380,CC-BY-4.0,"""CAPAL PVC KANAK KANAK_2"" by eeelabvisual (Sketchfab), via Objaverse"
+000074a334c541878360457c672b6c2e,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/000074a334c541878360457c672b6c2e,CC-BY-4.0,"""Worn Flip Flop"" by inciprocal.com (Sketchfab), via Objaverse"
+29415280edd646c58a58af50dad35e86,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/29415280edd646c58a58af50dad35e86,CC-BY-4.0,"""CAPAL TRADISIONAL"" by eeelabvisual (Sketchfab), via Objaverse"
+e7554c25e05a47f7b1dda39c48ae2a06,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/e7554c25e05a47f7b1dda39c48ae2a06,CC-BY-4.0,"""CAPAL PVC KANAK KANAK"" by eeelabvisual (Sketchfab), via Objaverse"
+e365d8cfd6354316b57ba7e312c7de62,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/e365d8cfd6354316b57ba7e312c7de62,CC-BY-4.0,"""GUCCI SLIP-ON"" by 2ndlr (Sketchfab), via Objaverse"
+6fa3f6a894d942b6beabd6ae139ac835,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/6fa3f6a894d942b6beabd6ae139ac835,CC-BY-4.0,"""Unity Flipflops"" by runemarkstudio (Sketchfab), via Objaverse"
+3beebdeccab244658cf924b31d3f8c5f,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/3beebdeccab244658cf924b31d3f8c5f,CC-BY-4.0,"""ChanclaBlack"" by adridrana (Sketchfab), via Objaverse"
+62f95f8c60f84e6babf9aabe22808307,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/62f95f8c60f84e6babf9aabe22808307,CC-BY-4.0,"""tuox"" by 1164885032 (Sketchfab), via Objaverse"
+48b073d405e5472d9fd7e0dbe45c973e,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/48b073d405e5472d9fd7e0dbe45c973e,CC-BY-4.0,"""tuox_01"" by 1164885032 (Sketchfab), via Objaverse"
+1b29010d87eb4f41ab81d054d77d03e3,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/1b29010d87eb4f41ab81d054d77d03e3,CC-BY-4.0,"""Indoor Supper (Hello Kitty) (EMP(KDH)FAMOU15)"" by eeelabvisual (Sketchfab), via Objaverse"
+48ed2dc6a95c4ce990e58172b366d9fd,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/48ed2dc6a95c4ce990e58172b366d9fd,CC-BY-4.0,"""Adidas Flip flop"" by cweyrich (Sketchfab), via Objaverse"
+e477bd0455964257b9c4a4405f5e4769,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/e477bd0455964257b9c4a4405f5e4769,CC-BY-4.0,"""彩色鞋底模型"" by yunxiaoql (Sketchfab), via Objaverse"
+bb7a3b0f97fd4eb88d835c767bf91394,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/bb7a3b0f97fd4eb88d835c767bf91394,CC-BY-4.0,"""D10_Taijang_WK_2A_Small"" by supaweenn (Sketchfab), via Objaverse"
+0857f2ebd4fc46769a90e69225a558d4,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/0857f2ebd4fc46769a90e69225a558d4,CC-BY-4.0,"""Sandal"" by eddden (Sketchfab), via Objaverse"
+b8c4731778b14ff7ba3a4c6f0f8054c1,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/b8c4731778b14ff7ba3a4c6f0f8054c1,CC-BY-4.0,"""Nike Shoe !!"" by kyt6350 (Sketchfab), via Objaverse"
+d88f4a32eaf44c2594b20aa45dc5b79b,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/d88f4a32eaf44c2594b20aa45dc5b79b,CC-BY-4.0,"""Birkenstock-arizona-sandal"" by fakefurfetishferre (Sketchfab), via Objaverse"
+4ca15b1ecfc7488aa1eee308c2167641,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4ca15b1ecfc7488aa1eee308c2167641,CC-BY-4.0,"""Slipper 藍白拖"" by alicezi (Sketchfab), via Objaverse"
+599f18a33ce0446ab8dc48af7db00c1d,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/599f18a33ce0446ab8dc48af7db00c1d,CC-BY-4.0,"""Birkenstock Sandal"" by arkify (Sketchfab), via Objaverse"
+0ca6cd3601b94830b296119219eea117,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/0ca6cd3601b94830b296119219eea117,CC-BY-4.0,"""SOFFT-TULUM #003-Berlin Cinnamon"" by oscarlogex (Sketchfab), via Objaverse"
+eb8b6ec93ad4479c929d6d355b41680c,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/eb8b6ec93ad4479c929d6d355b41680c,CC-BY-4.0,"""Birkenstock Arizona sandal"" by alban (Sketchfab), via Objaverse"
+33f5a90402b14060afcfbbc7627f9cd4,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/33f5a90402b14060afcfbbc7627f9cd4,CC-BY-4.0,"""Sandal"" by Noroff3D (Sketchfab), via Objaverse"
+9019e3c6f5b14b0c8c1b2b8ba9d71987,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/9019e3c6f5b14b0c8c1b2b8ba9d71987,CC-BY-4.0,"""Kasut Tun Aminah (EMP(JHR) 8O)"" by eeelabvisual (Sketchfab), via Objaverse"
+cb25b9b10ec54c10b9306e3bd3204c12,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/cb25b9b10ec54c10b9306e3bd3204c12,CC-BY-4.0,"""Kasut Dang Anum (EMP(JHR) 8I)"" by eeelabvisual (Sketchfab), via Objaverse"
+fe19aee8cbfc44d68f2af6cd39eb0b72,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/fe19aee8cbfc44d68f2af6cd39eb0b72,CC-BY-4.0,"""Sandal"" by azureinferno (Sketchfab), via Objaverse"
+f546c5dc05834c788da2f48fb81e5582,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/f546c5dc05834c788da2f48fb81e5582,CC-BY-4.0,"""SOFFT-TULUM #003-Glasgow Malva"" by oscarlogex (Sketchfab), via Objaverse"
+ea33b0f4f7fa4b2594707d2588fd0f75,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/ea33b0f4f7fa4b2594707d2588fd0f75,CC-BY-4.0,"""SOFFT-TULUM #003-Bentley Yellow"" by oscarlogex (Sketchfab), via Objaverse"
+921bfd09e37941888da7dd62d982df41,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/921bfd09e37941888da7dd62d982df41,CC-BY-4.0,"""Slipers2"" by neutralize (Sketchfab), via Objaverse"
+91d1a4eccefa4bcbbd72292c8a509cc9,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/91d1a4eccefa4bcbbd72292c8a509cc9,CC-BY-4.0,"""Tuah Sandal"" by eeelabvisual (Sketchfab), via Objaverse"
+1a53231bee5d44f58cc2c33b76ade1d5,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/1a53231bee5d44f58cc2c33b76ade1d5,CC-BY-4.0,"""D' Klangit Footwear (EMP(JHR) 15B)"" by eeelabvisual (Sketchfab), via Objaverse"
+defdcd74b39c4c0ebc0fbfcb19fdb474,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/defdcd74b39c4c0ebc0fbfcb19fdb474,CC-BY-4.0,"""Teva - Voya Infinity"" by mitch.harvey (Sketchfab), via Objaverse"
+6f899279c25b43f9892fc598a8b2b55c,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/6f899279c25b43f9892fc598a8b2b55c,CC-BY-4.0,"""SS'22 - BWM00032 - ROUGH PLATFORM"" by oscarlogex (Sketchfab), via Objaverse"
+08bd8ca1e1c34540bc66c3e1d4f7f287,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/08bd8ca1e1c34540bc66c3e1d4f7f287,CC-BY-4.0,"""Capal Tradisional1"" by eeelabvisual (Sketchfab), via Objaverse"
+f117b0c64b534181a967b9a9a681a237,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/f117b0c64b534181a967b9a9a681a237,CC-BY-4.0,"""Capal Tradisional2"" by eeelabvisual (Sketchfab), via Objaverse"
+4dbd31f8ccad4e6f8a9a4255d76448a7,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4dbd31f8ccad4e6f8a9a4255d76448a7,CC-BY-4.0,"""Vahina Shoe"" by xbouquin (Sketchfab), via Objaverse"
+77ce2991aa004df7906954f8d97715ff,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/77ce2991aa004df7906954f8d97715ff,CC-BY-4.0,"""Shoe, shoes, womens shoes,"" by denis_gareev (Sketchfab), via Objaverse"
+673dbc21651f432aabf7788b2d0cb8e3,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/673dbc21651f432aabf7788b2d0cb8e3,CC-BY-4.0,"""Leather Sandal #AgisoftClothesChallenge"" by Sircher (Sketchfab), via Objaverse"
+236d43744d2e42db923b0dbd7ee0e911,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/236d43744d2e42db923b0dbd7ee0e911,CC-BY-4.0,"""Sandal (1)"" by edemaistre (Sketchfab), via Objaverse"
+9fa4f50b845f4ecd96c88dcca941db05,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/9fa4f50b845f4ecd96c88dcca941db05,CC-BY-4.0,"""Sandal (2)"" by edemaistre (Sketchfab), via Objaverse"
+284d8197f9d645df801ac0a5852a588a,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/284d8197f9d645df801ac0a5852a588a,CC-BY-4.0,"""D' Klangit Footwear (EMP(JHR) 15J)"" by eeelabvisual (Sketchfab), via Objaverse"
+12df0b75adc84fe58e49e602308dcef7,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/12df0b75adc84fe58e49e602308dcef7,CC-BY-4.0,"""D' Klangit Footwear (EMP(JHR) 15L)"" by eeelabvisual (Sketchfab), via Objaverse"
+1e833779b9f842c486ed5048b96e98d1,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/1e833779b9f842c486ed5048b96e98d1,CC-BY-4.0,"""D' Klangit Footwear (EMP(JHR) 15L)"" by eeelabvisual (Sketchfab), via Objaverse"
+af3c587256c146baa928c71ffe9eff77,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/af3c587256c146baa928c71ffe9eff77,CC-BY-4.0,"""Creative Commons Sandals"" by rafuq (Sketchfab), via Objaverse"
+46cc1ad784d54003b15812936065a2c8,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/46cc1ad784d54003b15812936065a2c8,CC-BY-4.0,"""Shoes classic black"" by Root_3D (Sketchfab), via Objaverse"
+dae1166d6d9e49e39106ce1af27d03ee,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/dae1166d6d9e49e39106ce1af27d03ee,CC-BY-4.0,"""TOTEC - BANDY - GLAZED GINGER"" by oscarlogex (Sketchfab), via Objaverse"
+4f4900dfb3934ff2bc4d31b685eb9670,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4f4900dfb3934ff2bc4d31b685eb9670,CC-BY-4.0,"""TOTEC - BANDY - TOASTED ALMOND"" by oscarlogex (Sketchfab), via Objaverse"
+9c2e912b845f4ae5860dcd17e0df4e11,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/9c2e912b845f4ae5860dcd17e0df4e11,CC-BY-4.0,"""TOTEC - BANDY - W. WEATHER"" by oscarlogex (Sketchfab), via Objaverse"
+16dbce6f08404f4d8b2ceea9eeb689ce,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/16dbce6f08404f4d8b2ceea9eeb689ce,CC-BY-4.0,"""Sandal R"" by yf.3d.xyz (Sketchfab), via Objaverse"
+70db1c37b96c4c50811b68a446c0de01,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/70db1c37b96c4c50811b68a446c0de01,CC-BY-4.0,"""Sandal L"" by yf.3d.xyz (Sketchfab), via Objaverse"
+0bf4013527064475b4c7c41203e3b759,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/0bf4013527064475b4c7c41203e3b759,CC-BY-4.0,"""Art 2"" by genti.musaj (Sketchfab), via Objaverse"
+50b7cf68173541c1a16b0dfaf39911af,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/50b7cf68173541c1a16b0dfaf39911af,CC-BY-4.0,"""Shoes loafers"" by Root_3D (Sketchfab), via Objaverse"
+27abe84ed89345f39b529f09757c4de8,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/27abe84ed89345f39b529f09757c4de8,CC-BY-4.0,"""PB128 Shoe Low"" by pbr-scans (Sketchfab), via Objaverse"
+577d3b0c2d4e42909c0a9cb761d8e0d7,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/577d3b0c2d4e42909c0a9cb761d8e0d7,CC-BY-4.0,"""SP'21 - GISELLE - Green Muli fabric BR0020563"" by oscarlogex (Sketchfab), via Objaverse"
+8ad044978b0d4ec09a48a299a3848443,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/8ad044978b0d4ec09a48a299a3848443,CC-BY-4.0,"""PB127 Shoe Hi"" by pbr-scans (Sketchfab), via Objaverse"
+29e0c60caeab4190855abd3259372a4f,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/29e0c60caeab4190855abd3259372a4f,CC-BY-4.0,"""PB133 Shoe Hi"" by pbr-scans (Sketchfab), via Objaverse"
+5ad02ecf7bb34425a8c4a1be2b554be9,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/5ad02ecf7bb34425a8c4a1be2b554be9,CC-BY-4.0,"""Child Shoe"" by desktopdan (Sketchfab), via Objaverse"
+4c43536c49e7409a911926dc7dd26aff,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4c43536c49e7409a911926dc7dd26aff,CC-BY-4.0,"""2020"" by jimjohnny2 (Sketchfab), via Objaverse"
+6430cc007e17456e97f1940e1641cedc,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/6430cc007e17456e97f1940e1641cedc,CC-BY-4.0,"""Slipper"" by aaa888 (Sketchfab), via Objaverse"
+ce4e12ab751245e28819e9c8d16ce4c7,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/ce4e12ab751245e28819e9c8d16ce4c7,CC-BY-4.0,"""Shoe1"" by jimmygunawan (Sketchfab), via Objaverse"
+a337046823fc4e41a3cc7187d263d046,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/a337046823fc4e41a3cc7187d263d046,CC-BY-4.0,"""PB127 Shoe Mid"" by pbr-scans (Sketchfab), via Objaverse"
+bae498f934344556841afc86ceec6a15,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/bae498f934344556841afc86ceec6a15,CC-BY-4.0,"""123"" by nainaikb0914 (Sketchfab), via Objaverse"
+abf6b5e69ff443b6a7a5d94402403e86,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/abf6b5e69ff443b6a7a5d94402403e86,CC-BY-4.0,"""Shoes Leather White (A6-4)"" by eeelabvisual (Sketchfab), via Objaverse"
+6d656faa5a1d4309a43cb5763cba002f,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/6d656faa5a1d4309a43cb5763cba002f,CC-BY-4.0,"""PB130 Shoe Low"" by pbr-scans (Sketchfab), via Objaverse"
+0ad165ecf7264702b7b805b1d0c3967e,shoe,Objaverse (Sketchfab),https://sketchfab.com/3d-models/0ad165ecf7264702b7b805b1d0c3967e,CC-BY-4.0,"""PB133 Shoe Low"" by pbr-scans (Sketchfab), via Objaverse"
+642f7070f855479d88406de3e518d049,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/642f7070f855479d88406de3e518d049,CC-BY-4.0,"""DB2 08 Pic"" by reinierhamel (Sketchfab), via Objaverse"
+34401b6462e3454189f292f2b03a0d67,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/34401b6462e3454189f292f2b03a0d67,CC-BY-4.0,"""Sock Jamel 05"" by onsocks (Sketchfab), via Objaverse"
+ee3cfcf00b2841e0929ff8c560afcbd6,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/ee3cfcf00b2841e0929ff8c560afcbd6,CC-BY-4.0,"""BS_Collection: Nita"" by kusaka_clothes (Sketchfab), via Objaverse"
+4d98c602d2b14f1db312cb057ec07feb,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4d98c602d2b14f1db312cb057ec07feb,CC-BY-4.0,"""Sock Jamel 02"" by onsocks (Sketchfab), via Objaverse"
+7a9e79960bb34a619dccb6998a99fe28,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/7a9e79960bb34a619dccb6998a99fe28,CC-BY-4.0,"""Sock Jamel 03"" by onsocks (Sketchfab), via Objaverse"
+efa4830b638d4ae88dac2e15daea7f55,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/efa4830b638d4ae88dac2e15daea7f55,CC-BY-4.0,"""sock"" by diana_k91 (Sketchfab), via Objaverse"
+4dc24ce9621c49cb8d6cc50594b5e38a,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4dc24ce9621c49cb8d6cc50594b5e38a,CC-BY-4.0,"""Sock Jamel 01"" by onsocks (Sketchfab), via Objaverse"
+2e8124ce4e6344c8b8cf110de25735ac,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/2e8124ce4e6344c8b8cf110de25735ac,CC-BY-4.0,"""Geol316_1B"" by WWUGeology (Sketchfab), via Objaverse"
+48bc4666fc1f42fda938f5ce7750bcdf,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/48bc4666fc1f42fda938f5ce7750bcdf,CC-BY-4.0,"""Glove4"" by LeroyLCerejo (Sketchfab), via Objaverse"
+ed58c7cf06f54647ae9080d9f092b5a4,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/ed58c7cf06f54647ae9080d9f092b5a4,CC-BY-4.0,"""Mediaval Glove Stylised"" by gilles.schaeck (Sketchfab), via Objaverse"
+273224fe5546484aaaa5de9860cef11c,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/273224fe5546484aaaa5de9860cef11c,CC-BY-4.0,"""CT Gloves | Icarus Fell"" by firexstudio (Sketchfab), via Objaverse"
+8b1646c602ba4c758b48efb780f55a36,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/8b1646c602ba4c758b48efb780f55a36,CC-BY-4.0,"""Racing gloves"" by layne (Sketchfab), via Objaverse"
+661c85f7cea14b7c81fb30b31d603cab,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/661c85f7cea14b7c81fb30b31d603cab,CC-BY-4.0,"""Leo-Pekka Tähti’s racing glove"" by urheilumuseo (Sketchfab), via Objaverse"
+3cd9c8ec6d914268a8ebb87a135af44a,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/3cd9c8ec6d914268a8ebb87a135af44a,CC-BY-4.0,"""Kari Kinnunen's Ice Hockey Glove"" by urheilumuseo (Sketchfab), via Objaverse"
+3b321da343714e9597e3e86af8a0a7a6,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/3b321da343714e9597e3e86af8a0a7a6,CC-BY-4.0,"""Gloves for fps game"" by bobeer (Sketchfab), via Objaverse"
+437e50e2a7b441ba87d54392c39c0baf,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/437e50e2a7b441ba87d54392c39c0baf,CC-BY-4.0,"""Work Glove .obj"" by adamaf (Sketchfab), via Objaverse"
+7f7d9831de524660b6e2428ac19a674f,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/7f7d9831de524660b6e2428ac19a674f,CC-BY-4.0,"""CSGO Terrorist Hand Model with Joints"" by bottlefliper19 (Sketchfab), via Objaverse"
+45f9e55f493142a99b1673e4da1a4119,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/45f9e55f493142a99b1673e4da1a4119,CC-BY-4.0,"""Tactical Gloves"" by DenisKorablyov (Sketchfab), via Objaverse"
+27264d84a0d24e6a84337b09e4395621,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/27264d84a0d24e6a84337b09e4395621,CC-BY-4.0,"""Pre-Processed Glove"" by mikkoh (Sketchfab), via Objaverse"
+78ad52407559472083428637948f9482,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/78ad52407559472083428637948f9482,CC-BY-4.0,"""Mesh3glove"" by borisban (Sketchfab), via Objaverse"
+521804314ee74a3e976c84e235757ea0,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/521804314ee74a3e976c84e235757ea0,CC-BY-4.0,"""glove_6-6-20_deci600k"" by lamont-media (Sketchfab), via Objaverse"
+5b54ed8243804b6baa399a61439fe5e1,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/5b54ed8243804b6baa399a61439fe5e1,CC-BY-4.0,"""Baseball Glove"" by Laserdesign (Sketchfab), via Objaverse"
+f4652dd83c134e17a730e02a2cdd234e,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/f4652dd83c134e17a730e02a2cdd234e,CC-BY-4.0,"""Baseball Glove"" by m.lando (Sketchfab), via Objaverse"
+52b2faaf84ff4300b64195757976509a,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/52b2faaf84ff4300b64195757976509a,CC-BY-4.0,"""Dirty mud glove"" by Praveenp (Sketchfab), via Objaverse"
+f1ccffa259d942a9bfcd1b3ce9236188,distractor_clothing,Objaverse (Sketchfab),https://sketchfab.com/3d-models/f1ccffa259d942a9bfcd1b3ce9236188,CC-BY-4.0,"""Eino Kaakkolahti's Pesäpallo Glove"" by urheilumuseo (Sketchfab), via Objaverse"
+4d2aa226e788479a94d7a326152e1f98,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4d2aa226e788479a94d7a326152e1f98,CC-BY-4.0,"""Bread"" by QuadDam (Sketchfab), via Objaverse"
+3e0ce2a765b24ccaad8d780d84db9170,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/3e0ce2a765b24ccaad8d780d84db9170,CC-BY-4.0,"""Sliced Bread Loaf (Game Ready / PBR)"" by meerschaumdigital (Sketchfab), via Objaverse"
+3f2814ac08c348b3bfe15262c8ec6b05,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/3f2814ac08c348b3bfe15262c8ec6b05,CC-BY-4.0,"""Semmel"" by 3dtwins (Sketchfab), via Objaverse"
+03cc1e92bbdc4d448701ac8979a6a4f6,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/03cc1e92bbdc4d448701ac8979a6a4f6,CC-BY-4.0,"""Bread Scan"" by QuadDam (Sketchfab), via Objaverse"
+daf4801f72ae4f9eba9c338afbbb2926,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/daf4801f72ae4f9eba9c338afbbb2926,CC-BY-4.0,"""(Game Ready Free) Bread Loaf / Буханка хлеба"" by Igrodev (Sketchfab), via Objaverse"
+ba2dccb476b64730a0bf997855245d22,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/ba2dccb476b64730a0bf997855245d22,CC-BY-4.0,"""Cereal Bread"" by leoskateman (Sketchfab), via Objaverse"
+f5ac20ab3a984cc2a5a9e4ee72567bd1,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/f5ac20ab3a984cc2a5a9e4ee72567bd1,CC-BY-4.0,"""Bread Scan"" by therendercode (Sketchfab), via Objaverse"
+248f4cb5b324497888b97e4fe7f84964,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/248f4cb5b324497888b97e4fe7f84964,CC-BY-4.0,"""baguette(Low Poly) old ver."" by okajima (Sketchfab), via Objaverse"
+598306d7b9824f3eba00c1adaf225d6e,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/598306d7b9824f3eba00c1adaf225d6e,CC-BY-4.0,"""3D Bread 010 SQ-2K-JPG"" by struffelproductions (Sketchfab), via Objaverse"
+ce86584fa4e240239f6325146be7d76f,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/ce86584fa4e240239f6325146be7d76f,CC-BY-4.0,"""Bread"" by bogdanzloy20280 (Sketchfab), via Objaverse"
+1897a2f4dd554b9d959685650d2be0b6,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/1897a2f4dd554b9d959685650d2be0b6,CC-BY-4.0,"""1 - light bread with raisin"" by karin.bostrom (Sketchfab), via Objaverse"
+5d8d59f174e743c9a68a6b9b6084aa43,distractor_food,Objaverse (Sketchfab),https://sketchfab.com/3d-models/5d8d59f174e743c9a68a6b9b6084aa43,CC-BY-4.0,"""Banana bread"" by elaughli (Sketchfab), via Objaverse"
+3d43b4602cee469ab6dbba54a00eb4fd,distractor_toy,Objaverse (Sketchfab),https://sketchfab.com/3d-models/3d43b4602cee469ab6dbba54a00eb4fd,CC-BY-4.0,"""Ellen Park Art 2907 Ejp95 Fa16 Bearattempt2"" by ejp95 (Sketchfab), via Objaverse"
+fd6a48cc80194eb3839cca1975cf3f06,distractor_toy,Objaverse (Sketchfab),https://sketchfab.com/3d-models/fd6a48cc80194eb3839cca1975cf3f06,CC-BY-4.0,"""1105448013_曾采盈_泰迪玩具熊"" by saucetreasure15 (Sketchfab), via Objaverse"
+8ce1da97aa404bc099a898f29a3025ae,distractor_toy,Objaverse (Sketchfab),https://sketchfab.com/3d-models/8ce1da97aa404bc099a898f29a3025ae,CC-BY-4.0,"""Prueba oso 2"" by camicaballero (Sketchfab), via Objaverse"
+58170dffb40e49c4a4b8217fad76f5ed,distractor_toy,Objaverse (Sketchfab),https://sketchfab.com/3d-models/58170dffb40e49c4a4b8217fad76f5ed,CC-BY-4.0,"""OSO-Carolina Moreno Bermúdez"" by carmelacaballero (Sketchfab), via Objaverse"
+4fb45e1ca1e04e0aa5f1222b6aaebae8,distractor_toy,Objaverse (Sketchfab),https://sketchfab.com/3d-models/4fb45e1ca1e04e0aa5f1222b6aaebae8,CC-BY-4.0,"""whithered freddy is Running"" by jetaguayago15 (Sketchfab), via Objaverse"
+1bc786bf78a34e7cad0b559fb7391a47,distractor_toy,Objaverse (Sketchfab),https://sketchfab.com/3d-models/1bc786bf78a34e7cad0b559fb7391a47,CC-BY-4.0,"""Teddy"" by doepp (Sketchfab), via Objaverse"
+1b99b250bced4666b709b6d911f1f152,distractor_toy,Objaverse (Sketchfab),https://sketchfab.com/3d-models/1b99b250bced4666b709b6d911f1f152,CC-BY-4.0,"""teddy bear"" by maestronoov (Sketchfab), via Objaverse"
+ad89f59278e5408a8dd8112dc07929e6,distractor_toy,Objaverse (Sketchfab),https://sketchfab.com/3d-models/ad89f59278e5408a8dd8112dc07929e6,CC-BY-4.0,"""Bear"" by Cxrly97 (Sketchfab), via Objaverse"
+23d22ba864ab495f82ea6efba5d3d1ee,distractor_toy,Objaverse (Sketchfab),https://sketchfab.com/3d-models/23d22ba864ab495f82ea6efba5d3d1ee,CC-BY-4.0,"""Teddybear"" by MrPuppet (Sketchfab), via Objaverse"
+befa3f35d1614027b6f02b80cb59afdc,distractor_toy,Objaverse (Sketchfab),https://sketchfab.com/3d-models/befa3f35d1614027b6f02b80cb59afdc,CC-BY-4.0,"""Bear 2"" by Cxrly97 (Sketchfab), via Objaverse"
+garden_gloves_01,distractor_clothing,Poly Haven,https://polyhaven.com/a/garden_gloves_01,CC0,
+fishermans_hat,distractor_clothing,Poly Haven,https://polyhaven.com/a/fishermans_hat,CC0,
+sweet_potato,distractor_food,Poly Haven,https://polyhaven.com/a/sweet_potato,CC0,
+hamburger_buns,distractor_food,Poly Haven,https://polyhaven.com/a/hamburger_buns,CC0,
+food_avocado_01,distractor_food,Poly Haven,https://polyhaven.com/a/food_avocado_01,CC0,
+bananas,distractor_food,Poly Haven,https://polyhaven.com/a/bananas,CC0,
+rubber_duck_toy,distractor_toy,Poly Haven,https://polyhaven.com/a/rubber_duck_toy,CC0,
+american_football,distractor_toy,Poly Haven,https://polyhaven.com/a/american_football,CC0,
+rock_07,distractor_stone,Poly Haven,https://polyhaven.com/a/rock_07,CC0,
+boulder_01,distractor_stone,Poly Haven,https://polyhaven.com/a/boulder_01,CC0,
+WoodenChair_01,distractor_furniture,Poly Haven,https://polyhaven.com/a/WoodenChair_01,CC0,
+SchoolChair_01,distractor_furniture,Poly Haven,https://polyhaven.com/a/SchoolChair_01,CC0,
+plastic_monobloc_chair_01,distractor_furniture,Poly Haven,https://polyhaven.com/a/plastic_monobloc_chair_01,CC0,
+metal_stool_01,distractor_furniture,Poly Haven,https://polyhaven.com/a/metal_stool_01,CC0,
+painted_wooden_stool,distractor_furniture,Poly Haven,https://polyhaven.com/a/painted_wooden_stool,CC0,
+bar_chair_round_01,distractor_furniture,Poly Haven,https://polyhaven.com/a/bar_chair_round_01,CC0,
+folding_wooden_stool,distractor_furniture,Poly Haven,https://polyhaven.com/a/folding_wooden_stool,CC0,
+old_tyre,distractor_wheel,Poly Haven,https://polyhaven.com/a/old_tyre,CC0,
+rusted_wheel_rim_01,distractor_wheel,Poly Haven,https://polyhaven.com/a/rusted_wheel_rim_01,CC0,
+d518e2ce054541e6b329dc2343307462,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/d518e2ce054541e6b329dc2343307462,CC-BY-4.0,"""Bicycle | Automaping"" by exotic_infinity (Sketchfab), via Objaverse"
+692d4d1536f647acb6c7f652a99ecca7,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/692d4d1536f647acb6c7f652a99ecca7,CC-BY-4.0,"""family bike"" by kreems (Sketchfab), via Objaverse"
+99d6dce2e49e4ba185ac108ab044524d,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/99d6dce2e49e4ba185ac108ab044524d,CC-BY-4.0,"""Bike Ardis Verona 28"""" by oksana_grym (Sketchfab), via Objaverse"
+43860f8a9f174cb9b9cc15a3f6786fbf,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/43860f8a9f174cb9b9cc15a3f6786fbf,CC-BY-4.0,"""3D road bike"" by jamielynne69 (Sketchfab), via Objaverse"
+a18eacf25ab74cfa9d2097755ae52c4c,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/a18eacf25ab74cfa9d2097755ae52c4c,CC-BY-4.0,"""MaleCycle_03"" by srijan09 (Sketchfab), via Objaverse"
+46f6b1cd2d7846a7b9a26b6e4f12e38d,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/46f6b1cd2d7846a7b9a26b6e4f12e38d,CC-BY-4.0,"""Mad Max Bike"" by kreems (Sketchfab), via Objaverse"
+5ebd3720da554fa2a60e0fa280c5ae7a,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/5ebd3720da554fa2a60e0fa280c5ae7a,CC-BY-4.0,"""Dirt bicycle 3D Model"" by Jj.Mmhh (Sketchfab), via Objaverse"
+c0e5f00e1f3f47d2b19088ced9b85932,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/c0e5f00e1f3f47d2b19088ced9b85932,CC-BY-4.0,"""Bicycle Simple"" by emelyarules (Sketchfab), via Objaverse"
+498702bf390a465893c21a6f9d7b7966,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/498702bf390a465893c21a6f9d7b7966,CC-BY-4.0,"""Commencal Absolut 2020"" by rrtyi (Sketchfab), via Objaverse"
+197dd882a69846e0825e80566996cbba,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/197dd882a69846e0825e80566996cbba,CC-BY-4.0,"""Bicycle"" by thedrone (Sketchfab), via Objaverse"
+fe10f12853044affbdc9e835eabc2c81,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/fe10f12853044affbdc9e835eabc2c81,CC-BY-4.0,"""BMX Bike"" by erdmdgdln (Sketchfab), via Objaverse"
+9de59aaa95ff42408b9869a72f3a89e4,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/9de59aaa95ff42408b9869a72f3a89e4,CC-BY-4.0,"""Toon Bike"" by teo (Sketchfab), via Objaverse"
+9d2902a4d3ec4921b3bc9c4eeeb7c13d,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/9d2902a4d3ec4921b3bc9c4eeeb7c13d,CC-BY-4.0,"""Bmx Bike"" by Grimecent (Sketchfab), via Objaverse"
+fd05cecce82346e5b85949a0e1be7dcd,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/fd05cecce82346e5b85949a0e1be7dcd,CC-BY-4.0,"""low poly bicycle"" by dadybandit (Sketchfab), via Objaverse"
+e202323db0264ef7b1bc278ff73bfed0,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/e202323db0264ef7b1bc278ff73bfed0,CC-BY-4.0,"""Old rusty bike"" by alban (Sketchfab), via Objaverse"
+de5b245bdc464756864fda7754fcfffc,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/de5b245bdc464756864fda7754fcfffc,CC-BY-4.0,"""Bike"" by Dintan (Sketchfab), via Objaverse"
+f256203558c24ea09385a861b917c75a,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/f256203558c24ea09385a861b917c75a,CC-BY-4.0,"""Bike"" by krichwow (Sketchfab), via Objaverse"
+c83ec2fa200d4c54a535f96944512297,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/c83ec2fa200d4c54a535f96944512297,CC-BY-4.0,"""Bike"" by YOUSEF_DEHGHAN (Sketchfab), via Objaverse"
+015777939fc3429ba4b5343be9d51ffa,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/015777939fc3429ba4b5343be9d51ffa,CC-BY-4.0,"""腳踏車 OBJ"" by qwer601129 (Sketchfab), via Objaverse"
+62ee76119f1c4524824edc80e2e5834e,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/62ee76119f1c4524824edc80e2e5834e,CC-BY-4.0,"""Lowrider Bike Game Res Baked/Textured"" by ShariffButler726 (Sketchfab), via Objaverse"
+94aa63eb26684465825f86062d82edea,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/94aa63eb26684465825f86062d82edea,CC-BY-4.0,"""Stylized Steam Bike"" by bondaru (Sketchfab), via Objaverse"
+c6cce8ec55634a0390055d0526029f1b,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/c6cce8ec55634a0390055d0526029f1b,CC-BY-4.0,"""Green Bicycle 🚲"" by AwesomeAmbz (Sketchfab), via Objaverse"
+b13f9b0f47d94b17884c995ce4e3ccc2,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/b13f9b0f47d94b17884c995ce4e3ccc2,CC-BY-4.0,"""2021-2_Gomez,Macarena_FGM-2_2"" by macarenagomez1 (Sketchfab), via Objaverse"
+08d23d386ea54399bf56e5f01a392674,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/08d23d386ea54399bf56e5f01a392674,CC-BY-4.0,"""Rusty Bicycle"" by zachiar (Sketchfab), via Objaverse"
+3bde1ab67c6448169b604dedad6828d8,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/3bde1ab67c6448169b604dedad6828d8,CC-BY-4.0,"""Bike"" by Remik.Papaj (Sketchfab), via Objaverse"
+ee3b649aa5ad4cda9580dc3f4a32bba9,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/ee3b649aa5ad4cda9580dc3f4a32bba9,CC-BY-4.0,"""bicycle"" by karinkakravchenko (Sketchfab), via Objaverse"
+78c531b540c84e9db17e095dd4dbe9a6,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/78c531b540c84e9db17e095dd4dbe9a6,CC-BY-4.0,"""Google bike"" by alban (Sketchfab), via Objaverse"
+75de632d4300496cae0d01c5ad4d8d6a,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/75de632d4300496cae0d01c5ad4d8d6a,CC-BY-4.0,"""Bike"" by 0101design (Sketchfab), via Objaverse"
+9894ad05cba6453383ca1a1f907d5bae,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/9894ad05cba6453383ca1a1f907d5bae,CC-BY-4.0,"""Bicicleta"" by appoyarte (Sketchfab), via Objaverse"
+6ff55560e82c47b98804d0ca3843f7ba,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/6ff55560e82c47b98804d0ca3843f7ba,CC-BY-4.0,"""Bicycle from Poly by Google"" by ie-niels (Sketchfab), via Objaverse"
+ee74fcdacb694abfb444cbcc5954526a,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/ee74fcdacb694abfb444cbcc5954526a,CC-BY-4.0,"""Retro Peugot Bicycle"" by william.sayin (Sketchfab), via Objaverse"
+12386167acf940c7ad2b548293f01b0d,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/12386167acf940c7ad2b548293f01b0d,CC-BY-4.0,"""my Schwinn"" by hcwiley (Sketchfab), via Objaverse"
+e624f969b87f496db6fe555ddbaf1691,distractor_bicycle,Objaverse (Sketchfab),https://sketchfab.com/3d-models/e624f969b87f496db6fe555ddbaf1691,CC-BY-4.0,"""DZ-5-2"" by feklo4ka (Sketchfab), via Objaverse"

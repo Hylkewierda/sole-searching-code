@@ -1,0 +1,59 @@
+<!-- Label Studio interface for the real low-viewpoint shoe set.
+     Paste into: Project > Settings > Labeling Interface > Code.
+
+     Per box (select a box, then answer; unanswered = default):
+       occlusion  none (default) / partial (<50% hidden) / heavy (>=50% hidden)
+       view       which side of the shoe faces the camera (unanswered = unknown)
+       blur       tick only when the shoe is visibly motion-blurred
+     Label "ignore" for shoes too small or ambiguous to demand from a detector;
+     they count as neither a miss nor a false positive.
+
+     Truncation by the image border and box size are computed by the evaluation
+     script, so they are not labeled here. -->
+<View>
+  <Image name="image" value="$image" zoom="true" zoomControl="true" maxWidth="100%"/>
+  <RectangleLabels name="label" toName="image" canRotate="false">
+    <Label value="shoe" background="#0BFF00" hotkey="1"/>
+    <Label value="ignore" background="#999999" hotkey="2"/>
+  </RectangleLabels>
+
+  <View visibleWhen="region-selected">
+    <Header value="Selected box"/>
+    <Choices name="occlusion" toName="image" perRegion="true" choice="single-radio" showInline="true">
+      <Choice value="none"/>
+      <Choice value="partial"/>
+      <Choice value="heavy"/>
+    </Choices>
+    <Choices name="view" toName="image" perRegion="true" choice="single-radio" showInline="true">
+      <Choice value="side"/>
+      <Choice value="front"/>
+      <Choice value="back"/>
+      <Choice value="top"/>
+      <Choice value="sole"/>
+    </Choices>
+    <Choices name="blur" toName="image" perRegion="true" choice="multiple" showInline="true">
+      <Choice value="motion blur"/>
+    </Choices>
+  </View>
+
+  <Header value="Whole image"/>
+  <Choices name="setting" toName="image" choice="single-radio" showInline="true" required="true">
+    <Choice value="indoor"/>
+    <Choice value="outdoor"/>
+  </Choices>
+  <Choices name="lighting" toName="image" choice="multiple" showInline="true">
+    <Choice value="backlight"/>
+    <Choice value="low light"/>
+    <Choice value="hard shadows"/>
+  </Choices>
+  <Choices name="floor" toName="image" choice="single-radio" showInline="true" required="true">
+    <Choice value="tiles"/>
+    <Choice value="wood"/>
+    <Choice value="carpet"/>
+    <Choice value="concrete"/>
+    <Choice value="asphalt"/>
+    <Choice value="pavers"/>
+    <Choice value="grass or soil"/>
+    <Choice value="other"/>
+  </Choices>
+</View>

@@ -1,0 +1,9 @@
+# Minimal smoke-test scene: one floor, one placeholder object, low camera.
+seed: 0
+num_images: 4
+resolution: [640, 640]
+camera:
+  height_m: [0.05, 0.30]   # distance of the lens above the floor
+  pitch_deg: [-5, 15]      # 0 = horizontal, positive = looking down
+render:
+  samples: 32

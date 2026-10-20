@@ -1,0 +1,2 @@
+# Label Studio in its own venv: it pins many dependencies.
+label-studio>=1.13

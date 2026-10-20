@@ -1,0 +1,9 @@
+# Baselines (host Python 3.11, not Blender's Python). Tested 2026-09-29 on macOS arm64.
+torch==2.14.0
+torchvision==0.29.0
+transformers==5.17.0
+pillow==12.3.0
+ultralytics==8.4.165
+fiftyone==1.22.0
+# fiftyone 1.22 imports strawberry, which breaks on graphql-core 3.3
+graphql-core<3.3

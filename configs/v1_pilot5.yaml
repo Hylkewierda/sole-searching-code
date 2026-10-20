@@ -1,0 +1,189 @@
+# Pilot 5 (2026-10-03): v1_pilot4.yaml plus shoe lookalikes as unlabeled distractors
+# (socks, gloves, bread, plush toys, stones, chair/stool legs, tyres). Changes vs pilot 4 are marked "pilot5";
+# "pilot4" marks the earlier changes vs v1.yaml.
+# Generator v1: shoes in pairs with procedural legs, low camera, CC0 floors and HDRIs.
+# Every factor has `randomize`; when false it uses the fixed value in `fixed`,
+# so the ablation (research question 2) is one switch per run.
+seed: 0
+resolution: [640, 480]       # 4:3 like phone photos
+poses_per_scene: 2           # camera poses rendered per sampled scene
+render:
+  samples: 32
+  noise_threshold: 0.05
+
+shoes:
+  randomize: true            # false: always the first model in `fixed.model`
+  dirs: assets/shoes         # every subfolder is one model (GSO obj or Poly Haven glTF)
+  fixed: {model: ASICS_GELChallenger_9_Royal_BlueWhiteBlack}
+  # Toe direction is guessed as "the end opposite the highest point"; these models get it
+  # wrong (thong straps, a moccasin vamp) and are turned 180 degrees.
+  # Checked on a top-down lineup of all models, 2026-09-29.
+  flip_toe:
+    - Mens_Billfish_Slip_On_in_Coffee_nK6AJJAHOae
+    - REEF_BRAIDED_CUSHION
+    - REEF_ZENFUN
+  # Footwear types (generator/footwear_assets.csv; models not listed are closed shoes).
+  # Without `types` only the original GSO / Poly Haven shoes are used and every model is
+  # equally likely (the configs before 2026-10-01).
+  types: generator/footwear_assets.csv
+  type_weights: {closed: 0.6, flipflop: 0.12, slide: 0.12, sandal: 0.1, slipper: 0.06}
+  objaverse_length_m: 0.27   # Objaverse models have no real scale; per-model length_m wins
+  exclude:                   # rejected in the footwear audit (scripts/audit_footwear.py, 2026-10-01)
+    - 16dbce6f08404f4d8b2ceea9eeb689ce   # crocs: broken scale/texture
+    - 29415280edd646c58a58af50dad35e86   # flip-flop: straps only
+    - 4ca15b1ecfc7488aa1eee308c2167641   # slide: flat plane
+    - 6fa3f6a894d942b6beabd6ae139ac835   # flip-flop: flat strip
+    - 70db1c37b96c4c50811b68a446c0de01   # crocs: broken
+    - abf6b5e69ff443b6a7a5d94402403e86   # closed: black box
+    - bb7a3b0f97fd4eb88d835c767bf91394   # slide: scan debris
+    - d88f4a32eaf44c2594b20aa45dc5b79b   # slide: broken scan
+    - defdcd74b39c4c0ebc0fbfcb19fdb474   # sandal: degenerate
+    - e7554c25e05a47f7b1dda39c48ae2a06   # flip-flop: broken sole
+    - ec7db4ed503a42edb31aa8184db6094c   # flip-flop: pair that does not split
+    - 91d1a4eccefa4bcbbd72292c8a509cc9   # slide: pair that does not split
+    - af3c587256c146baa928c71ffe9eff77   # sandal: not a sandal (boot-like shell)
+    - e477bd0455964257b9c4a4405f5e4769   # slide: lies on its side in the file
+    - b8c4731778b14ff7ba3a4c6f0f8054c1   # slide: noisy scan
+    - 50b7cf68173541c1a16b0dfaf39911af   # slipper: crumpled scan
+  loose:                     # pairs nobody wears: by a door, at the beach
+    probability: 0.25        # per scene
+    count: [1, 2]
+    distance_m: [0.3, 6.0]   # pilot4: was [0.3, 3.0]; log-uniform, like people
+    neat_probability: 0.6    # side by side; otherwise kicked apart, some on their side
+    type_weights: {closed: 0.2, flipflop: 0.3, slide: 0.3, sandal: 0.1, slipper: 0.1}
+
+people:
+  count_weights: [0.05, 0.20, 0.20, 0.15, 0.12, 0.10, 0.08, 0.06, 0.04]   # pilot4: up to 8 people (was 0..4)
+  pairs: true                # false: single shoes at random spots, no legs
+  stances: {standing: 0.35, walking: 0.50, lifted: 0.15}
+  distance_m: [0.25, 8.0]    # pilot4: was [0.25, 3.0]; from the camera to a person's feet
+  distance_sampling: log_uniform   # uniform made 67% of shoes small in the 500-image pilot
+  bearing_margin: 1.2        # >1 lets people stand partly outside the field of view
+
+legs:
+  enabled: true
+  geometry: articulated     # legacy = original cones + box; articulated = shaped people
+  bare_feet: true           # articulated only: open footwear gets a bare foot with toes, no sock
+  styles: {wide_trousers: 0.4, slim_trousers: 0.4, shorts: 0.2}
+  tint_strength: [0.0, 0.8]  # how far fabric colour is pulled to a random colour
+  articulated:
+    # Full-randomization config: every factor varies. For the ablation set randomize: false
+    # (uses fixed) or enabled: false (removes the effect).
+    knee_bend_m: {enabled: true, randomize: true, fixed: 0.085, range: [0.04, 0.12]}
+    hem_overlap_m: {enabled: true, randomize: true, fixed: 0.012, range: [0.0, 0.025]}
+    fold_amplitude_m: {enabled: true, randomize: true, fixed: 0.003, range: [0.001, 0.005]}
+    fold_phase_rad: {enabled: true, randomize: true, fixed: 0.0, range: [0.0, 6.283185307179586]}
+    sock_height_m: {enabled: true, randomize: true, fixed: 0.14, range: [0.06, 0.18]}
+    sock_color: random       # or fixed linear RGB, e.g. [0.72, 0.72, 0.69]
+    rounded_torso: true      # false = original box, also disables upper_body
+    upper_body: true         # adds deterministic head, sleeves and hands
+
+floor:
+  randomize: true
+  dir: assets/floors
+  tile_m: [0.8, 2.5]         # real-world size of one texture repeat
+  fixed: {texture: null, tile_m: 1.5}   # null = first texture in dir
+
+lighting:
+  randomize: true
+  dir: assets/hdris
+  strength: [0.4, 2.0]
+  sun_probability: 0.5       # adds hard shadows
+  sun_energy: [1.0, 6.0]
+  sun_elevation_deg: [10, 70]
+  fixed: {hdri: null, strength: 1.0}   # null = first HDRI in dir, no sun
+
+camera:
+  randomize: true
+  height_m: [0.03, 0.30]
+  pitch_deg: [-5, 20]        # 0 = horizontal, positive = looking down
+  roll_deg: [-4, 4]
+  hfov_deg: [60, 80]         # phone main cameras are about 65-75 degrees
+  fixed: {height_m: 0.10, pitch_deg: 5, roll_deg: 0, hfov_deg: 70}
+
+distractors:
+  enabled: true
+  # primitives = random cubes/cylinders/spheres/cones (the original v1, also used by
+  # configs without `mode`); assets = real models from generator/fetch_distractors.py
+  # (Objaverse CC-BY animals and litter, Poly Haven CC0 street objects) plus
+  # procedural leaves. Hard negatives: they never get a label but do occlude shoes.
+  mode: assets
+  count: [0, 8]              # pilot4: was [0, 6], more floor area to fill
+  size_m: [0.05, 0.5]        # primitives only
+  distance_m: [0.4, 8.0]     # pilot4: was [0.4, 4.0], so small far objects are not always shoes; not closer: near distractors blocked the whole view
+  min_gap_m: 0.3             # assets only: minimum distance to a person's feet
+  dir: assets/distractors
+  max_faces: 80000           # heavier scans are decimated when loaded
+  # Rejected in the audit render (scripts/audit_distractors.py, 2026-09-30):
+  # cartoon/toy styles, statues on a base, low-poly shapes, wrongly oriented scans.
+  exclude:
+    - 057dd0154cbc47549c73a092aa15199e   # dog: cartoon
+    - 1100336a3ab94d478e41e3136429cae4   # dog: floating pose
+    - 4ea3bf9b3f9c4d9ab5ce7f314df1ac9e   # dog: flat scan
+    - 6585a241d8bb43b69c840329a27b8a41   # dog: rotated
+    - f2bd49e39a864c889c5d6836ae8610b1   # dog: plastic toy look
+    - 3b3e36070dbc49059348a8d8f7e61d2a   # cat: statue on base
+    - 8745efe2cfc2425491cbd8a1aa5cc945   # cat: flat cartoon
+    - 93d7c9a0f0ba45eeb16897931d636720   # cat: toy
+    - a503ae2a7bdd43ada7f3bea3ae0a523f   # cat: distorted
+    - b5d4e86964954a7d988ab1fb601aca91   # cat: low-poly
+    - dfb4fd38aed142f9a547dfc9bdcb599f   # cat: ceramic statue
+    - 58a43c584b144a7b94dd3214c0f32755   # bird: cartoon
+    - 7b728da935a34c3c979a91e6b1c70a31   # bird: stylised
+    - adc573b9e44448448f63eacd0dbdbd7f   # rodent: sculpt
+    - f47fd7f41b0943359a9c7683d9bd600f   # rodent: low-poly blob
+    - 0d4169812bd34eb29b7b6f17939841c0   # bag: shapeless blob
+    - 6b352cc716e74d05a530b28f0aaa492b   # bag: sculpture
+    # pilot5: rejected in the lookalike audit (output/lookalike_audit, 2026-10-03)
+    - 2e8124ce4e6344c8b8cf110de25735ac   # clothing: shapeless sock blob
+    - 3b321da343714e9597e3e86af8a0a7a6   # clothing: two thin upright strips
+    - 7f7d9831de524660b6e2428ac19a674f   # clothing: low-poly sphere, broken import
+    - efa4830b638d4ae88dac2e15daea7f55   # clothing: thin white stick, broken import
+    - 4fb45e1ca1e04e0aa5f1222b6aaebae8   # toy: animatronic on a sphere
+    - 58170dffb40e49c4a4b8217fad76f5ed   # toy: untextured blob
+  category_weights: {dog: 1.0, cat: 1.0, bird: 0.8, rodent: 0.3, bag: 1.0, paper: 1.0,
+                     litter: 1.5, street: 1.0, debris: 0.3, leaf: 1.5,
+                     # pilot5: shoe lookalikes (hard negatives), about a third of all distractors
+                     clothing: 1.5, food: 1.0, toy: 1.0, stone: 1.0, furniture: 0.8, wheel: 0.4}
+  size_range_m:              # longest dimension of the model (tail/wings included)
+    dog: [0.45, 1.1]
+    cat: [0.4, 0.7]
+    bird: [0.25, 0.4]
+    rodent: [0.15, 0.35]
+    bag: [0.25, 0.7]
+    paper: [0.2, 0.6]
+    litter: [0.06, 0.35]
+    street: [0.15, 0.6]
+    debris: [0.2, 0.5]
+    leaf: [0.04, 0.14]
+    clothing: [0.12, 0.30]   # pilot5: socks, gloves, mittens, baseball gloves, a hat
+    food: [0.10, 0.40]       # pilot5: loaves, buns, sweet potato, avocado, bananas
+    toy: [0.15, 0.45]        # pilot5: plush bears, rubber duck, American football
+    stone: [0.08, 0.40]      # pilot5
+    furniture: [0.45, 1.0]   # pilot5: chairs and stools, their legs stand on the floor like legs
+    wheel: [0.45, 0.75]      # pilot5: tyre, wheel rim
+  leaves_per_cluster: [1, 8]
+  airborne:                  # "blowing past": lifted and tumbled instead of lying flat
+    categories: [paper, bag, leaf, litter]
+    probability: 0.35
+    height_m: [0.02, 0.5]
+  occluders:                 # assets only: placed on the line of sight to a shoe
+    probability: 0.5         # per scene
+    count: [1, 2]
+    shoe_distance_m: [0.6, 3.0]    # target shoes at this distance from the camera
+    fraction: [0.4, 0.85]          # where on the camera->shoe line
+    min_camera_distance_m: 0.25
+    lateral_shift: [-0.5, 0.5]     # times the occluder size: full vs partial cover
+    category_weights: {cat: 2.0, dog: 1.5, bird: 1.0, rodent: 0.5, bag: 1.0, paper: 1.0,
+                       litter: 0.5, leaf: 1.5, toy: 0.5, furniture: 0.5}   # pilot5: toy, furniture
+
+effects:
+  enabled: true
+  motion_blur_probability: 0.3
+  motion_blur_px: [3, 15]
+  noise_sigma: [0, 6]
+  jpeg_quality: [60, 95]
+
+labels:
+  min_box_px: 6              # smaller visible boxes are not labeled
+  min_visible_px: 30
