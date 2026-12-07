@@ -1,0 +1,26 @@
+# Walking sequences v1 (2026-10-29), research question 4: following shoes over time.
+# World, people, shoes, distractors, camera and image effects of pilot 9 (generator-final); only what
+# is needed for motion is new (section `walk`), so detection results and sequences stay comparable.
+# Why the numbers: walking speed 0.9-1.7 m/s and 1.6-2.1 steps/s (cadence ~100-125/min) are normal
+# adult gaits; stance 58-64% of the gait cycle; toe-off 20-60 deg heel lift, as the steep swing foot of
+# pilot 9 that pilot 11c showed to matter; heel strike 5-20 deg toe up. Exposure up to 1/30 s, the
+# longest a 30 fps video allows (pilot 9 drew stills up to 0.05 s).
+base: configs/v1_pilot9.yaml
+seed: 4000
+distractors:
+  moving: {categories: [], probability: 0.0}   # bicycles are not animated in sequences
+walk:
+  fps: 30                      # lower rates by taking every 2nd/3rd frame
+  duration_s: [2.0, 3.0]
+  walkers_weights: [0.55, 0.3, 0.15]   # 1, 2 or 3 people per sequence
+  distance_m: [0.5, 3.0]       # log-uniform, as pilot 9 people
+  crossing_probability: 0.7    # across the view, as pilot 9
+  crossing_jitter_deg: 20
+  speed_mps: [0.9, 1.7]
+  cadence_steps_per_s: [1.6, 2.1]
+  stance_fraction: [0.58, 0.64]
+  toe_off_deg: [20, 60]
+  heel_strike_deg: [-20, -5]
+  swing_lift_m: [0.04, 0.12]
+  foot_gap_m: [0.04, 0.09]     # half the lateral distance between the feet, as pilot 9 walkers
+  exposure_s: [0.004, 0.033]   # log-uniform per sequence

@@ -1,0 +1,5 @@
+supervision==0.30.0  # 0.31 removed sv.ByteTrack
+motmetrics==1.4.0
+numpy
+scipy
+pandas

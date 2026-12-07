@@ -764,6 +764,135 @@ def shoe_geometry(shoe, cam2world, K, width, height, sample):
     return in_image, max(0.0, truncation), view, abs(az), dist
 
 
+def person_boxes(person_objects, inst_map, by_name, shoe_meta, blurred, width, height, lab):
+    """One YOLO box per person (class 0): tight around every visible pixel of that person, so legs,
+    trousers, shoes and, when far enough away, torso, arms and head. Same rule as for hand-labeled
+    person boxes: visible part only, cut at the image border.
+
+    Motion blur (2D smear modes): the moving body is widened by half its smear length along the blur
+    direction, as the shoe boxes are; the shoes themselves use their own (already smeared) shoe boxes.
+    Cycles mode: the instance map already holds the rendered smear and is used as is.
+    Loose shoes without a person never get a person box. Uses no random draws, so existing configs
+    still give the same images and shoe labels.
+    Returns the label lines and per-person metadata for meta/<id>.json."""
+    shoes_by_name = {e["name"]: e for e in shoe_meta}
+    min_px = lab.get("person_min_visible_px", lab["min_visible_px"])
+    min_box = lab.get("person_min_box_px", lab["min_box_px"])
+    lines, meta = [], []
+    for idx, person in person_objects.items():
+        body_ids = [by_name[n] for n in person["names"] if n in by_name and n not in person["shoes"]]
+        ys, xs = np.nonzero(np.isin(inst_map, body_ids)) if body_ids else (np.array([]), np.array([]))
+        boxes, visible = [], int(len(xs))
+        b = blurred.get(idx)
+        if len(xs):
+            x1, x2, y1, y2 = int(xs.min()), int(xs.max()) + 1, int(ys.min()), int(ys.max()) + 1
+            if b and b.get("mode") != "cycles" and b.get("px", 0) > 1:
+                ang = math.radians(b["angle_deg"])
+                ex = int(round(abs(math.cos(ang)) * b["px"] / 2))
+                ey = int(round(abs(math.sin(ang)) * b["px"] / 2))
+                x1, x2, y1, y2 = max(0, x1 - ex), min(width, x2 + ex), max(0, y1 - ey), min(height, y2 + ey)
+            boxes.append((x1, y1, x2, y2))
+        for name in person["shoes"]:
+            e = shoes_by_name.get(name)
+            if e is None:
+                continue
+            visible += e["visible_px"]
+            if e.get("box_px"):
+                boxes.append(tuple(e["box_px"]))
+            elif e["visible_px"] and name in by_name:   # too small for a shoe label, still part of the person
+                sy, sx = np.nonzero(inst_map == by_name[name])
+                if len(sx):
+                    boxes.append((int(sx.min()), int(sy.min()), int(sx.max()) + 1, int(sy.max()) + 1))
+        entry = {"person": idx, "stance": person["stance"], "visible_px": visible, "labeled": False,
+                 "blur_px": b.get("px") if b else 0}
+        if boxes and visible >= min_px:
+            x1, y1 = min(bx[0] for bx in boxes), min(bx[1] for bx in boxes)
+            x2, y2 = max(bx[2] for bx in boxes), max(bx[3] for bx in boxes)
+            if x2 - x1 >= min_box and y2 - y1 >= min_box:
+                lines.append(f"0 {(x1 + x2) / 2 / width:.6f} {(y1 + y2) / 2 / height:.6f} "
+                             f"{(x2 - x1) / width:.6f} {(y2 - y1) / height:.6f}")
+                entry.update({"labeled": True, "box_px": [x1, y1, x2, y2],
+                              "truncated": [s for s, hit in (("top", y1 <= 0), ("left", x1 <= 0),
+                                                             ("right", x2 >= width), ("bottom", y2 >= height))
+                                            if hit]})
+        meta.append(entry)
+    return lines, meta
+
+
+def leash_dogs(distractors, person_objects, taken, rng, cfg):
+    """Move dog distractors next to a person, as dogs on a leash: with probability cfg['probability']
+    a dog is put beside a randomly chosen person at cfg['offset_m'] from that person's centre, to
+    the left or right of the walking direction and a little ahead or behind, facing the same way.
+    A position closer than cfg['min_gap_m'] to any other person's feet is tried again (up to 20 times);
+    without a free spot the dog stays where it was. Only called when the config has `leashed`,
+    so other configs keep their random draws."""
+    people = list(person_objects.items())
+    gap = cfg.get("min_gap_m", 0.25)
+    leashed = []   # dogs already put on a leash: two dogs never stand inside each other
+    for d in distractors:
+        if d.get("category") != "dog" or d.get("name") is None or d.get("airborne"):
+            continue
+        if rng.random() >= cfg["probability"]:
+            continue
+        idx, person = people[int(rng.integers(len(people)))]
+        cx, cy = person["center"]
+        h = person["heading"]
+        for _ in range(20):
+            side = rng.choice([-1.0, 1.0])
+            r = uniform(rng, cfg["offset_m"])
+            along = uniform(rng, cfg.get("along_m", [-0.3, 0.5]))
+            # heading h: walking direction in the floor plane; left/right is perpendicular to it
+            x = cx + along * math.cos(h) - side * r * math.sin(h)
+            y = cy + along * math.sin(h) + side * r * math.cos(h)
+            if all(math.dist((x, y), t) > gap for t in taken if t != (cx, cy)) and y > 0.3 \
+                    and all(math.dist((x, y), q) > rq + d.get("size_m", 0.5) / 2 for q, rq in leashed):
+                ob = bpy.data.objects[d["name"]]
+                ob.location = (x, y, ob.location[2])
+                # long axis along the walking direction; which end is the head is not known per model
+                base = 0.0 if ob.dimensions.x >= ob.dimensions.y else math.pi / 2
+                ob.rotation_euler = (0, 0, h + base + rng.choice([0.0, math.pi]) + uniform(rng, [-0.3, 0.3]))
+                d.update({"position": [x, y], "distance_m": round(math.hypot(x, y), 2), "leashed_to": idx})
+                leashed.append(((x, y), d.get("size_m", 0.5) / 2))
+                break
+
+
+def animal_boxes(distractors, inst_map, by_name, moved, width, height, lab, categories=("dog",)):
+    """One YOLO box per animal distractor of the given categories (class = index in `categories`),
+    tight around its visible pixels and cut at the image border, as for person boxes. A moving
+    animal (mover blur) is widened by half its smear length along the blur direction.
+    Distractors without a recorded object name (procedural leaves) are skipped. Uses no random
+    draws, so existing configs still give the same images, shoe and person labels.
+    Returns the label lines and per-animal metadata for meta/<id>.json."""
+    min_px = lab.get("animal_min_visible_px", lab["min_visible_px"])
+    min_box = lab.get("animal_min_box_px", lab["min_box_px"])
+    lines, meta = [], []
+    for d in distractors:
+        cat, name = d.get("category"), d.get("name")
+        if cat not in categories or name is None:
+            continue
+        idx = by_name.get(name)
+        ys, xs = np.nonzero(inst_map == idx) if idx is not None else (np.array([]), np.array([]))
+        entry = {"name": name, "category": cat, "id": d.get("id"), "role": d.get("role", "distractor"),
+                 "visible_px": int(len(xs)), "labeled": False}
+        if len(xs) >= min_px:
+            x1, x2, y1, y2 = int(xs.min()), int(xs.max()) + 1, int(ys.min()), int(ys.max()) + 1
+            m = moved.get(name)
+            if m and m.get("px", 0) > 1:
+                ang = math.radians(m.get("angle_deg", 0.0))
+                ex = int(round(abs(math.cos(ang)) * m["px"] / 2))
+                ey = int(round(abs(math.sin(ang)) * m["px"] / 2))
+                x1, x2, y1, y2 = max(0, x1 - ex), min(width, x2 + ex), max(0, y1 - ey), min(height, y2 + ey)
+            if x2 - x1 >= min_box and y2 - y1 >= min_box:
+                lines.append(f"{categories.index(cat)} {(x1 + x2) / 2 / width:.6f} {(y1 + y2) / 2 / height:.6f} "
+                             f"{(x2 - x1) / width:.6f} {(y2 - y1) / height:.6f}")
+                entry.update({"labeled": True, "box_px": [x1, y1, x2, y2],
+                              "truncated": [s for s, hit in (("top", y1 <= 0), ("left", x1 <= 0),
+                                                             ("right", x2 >= width), ("bottom", y2 >= height))
+                                            if hit]})
+        meta.append(entry)
+    return lines, meta
+
+
 # ------------------------------------------------------------------ effects
 
 def directional_blur(img, length, angle):
@@ -949,7 +1078,8 @@ def mover_motion_blur(img, inst_map, by_name, movers, rng, cfg, cam_pos, fx):
             soft = directional_blur(mask[..., None].astype(np.float32), length, angle)[..., 0]
             moving = directional_blur(img * mask[..., None], length, angle)
             img = moving + img * (1 - soft[..., None])
-        moved[name] = {"px": length, "speed_mps": round(speed, 2), "distance_m": round(dist, 2)}
+        moved[name] = {"px": length, "angle_deg": round(math.degrees(angle), 1), "speed_mps": round(speed, 2),
+                       "distance_m": round(dist, 2)}
     return img, moved
 
 
@@ -1014,7 +1144,7 @@ def main():
         raise ValueError("legs.geometry must be legacy or articulated")
     paths.require_data_root()
     out = paths.data_path(args.output_dir, paths.RENDERS)
-    for sub in ("images", "labels", "meta"):
+    for sub in ("images", "labels", "labels_person", "labels_dog", "meta"):
         (out / sub).mkdir(parents=True, exist_ok=True)
 
     bproc.init()
@@ -1196,18 +1326,29 @@ def main():
                                                             plain_material)
             else:
                 meta["distractors"] = add_distractors(scene, rng, cfg, floors, fabrics, hfov, centers)
+            leash = cfg["distractors"].get("leashed", {})
+            if leash.get("probability", 0) > 0 and scene.person_objects:
+                leash_dogs(meta["distractors"], scene.person_objects, centers, rng, leash)
             mv = cfg["distractors"].get("moving", {})
             for d in meta["distractors"]:
                 if d["category"] not in mv.get("categories", []) or rng.random() >= mv["probability"]:
                     continue
                 # riding across the view: turn the model's long axis along +-X, record it for the blur
                 ob = bpy.data.objects[d["name"]]
+                if "leashed_to" in d:   # walks with its person: keep the leash orientation
+                    d["moving"] = True
+                    spd = mv["speed_mps"][d["category"]] if isinstance(mv["speed_mps"], dict) else mv["speed_mps"]
+                    scene.movers[d["name"]] = {"center": tuple(d["position"]), "speed_mps": spd}
+                    continue
                 along_x = ob.dimensions.x >= ob.dimensions.y
                 yaw = (0.0 if along_x else math.pi / 2) + rng.choice([0.0, math.pi]) \
                     + math.radians(rng.normal(0, mv.get("heading_jitter_deg", 10)))
                 ob.rotation_euler = (0, 0, yaw)
                 d["moving"] = True
-                scene.movers[d["name"]] = {"center": tuple(d["position"]), "speed_mps": mv["speed_mps"]}
+                spd = mv["speed_mps"]
+                if isinstance(spd, dict):   # per category, e.g. {bicycle: [2.5, 7.0], dog: [0.8, 2.2]}
+                    spd = spd[d["category"]]
+                scene.movers[d["name"]] = {"center": tuple(d["position"]), "speed_mps": spd}
             oc = cfg["distractors"].get("occluders", {})
             if dmode == "assets" and oc.get("probability", 0) > 0 and rng.random() < oc["probability"]:
                 meta["distractors"] += add_occluders(scene, rng, cfg, distractor_models, shoes, plain_material)
@@ -1304,11 +1445,17 @@ def main():
                                      f"{(x2 - x1) / width:.6f} {(y2 - y1) / height:.6f}")
                         entry.update({"labeled": True, "box_px": [int(x1), int(y1), int(x2), int(y2)]})
                 shoe_meta.append(entry)
+            person_lines, person_meta = person_boxes(scene.person_objects, inst_map, by_name, shoe_meta, blurred,
+                                                     width, height, lab)
             (out / "labels" / f"{img_id}.txt").write_text("\n".join(lines) + ("\n" if lines else ""))
+            (out / "labels_person" / f"{img_id}.txt").write_text(
+                "\n".join(person_lines) + ("\n" if person_lines else ""))
+            dog_lines, dog_meta = animal_boxes(meta["distractors"], inst_map, by_name, moved, width, height, lab)
+            (out / "labels_dog" / f"{img_id}.txt").write_text("\n".join(dog_lines) + ("\n" if dog_lines else ""))
             (out / "meta" / f"{img_id}.json").write_text(json.dumps(
                 {**meta, "image": img_id, "camera": cams[k], "effects": fx, "people": n_people,
                  "people_geometry": scene.people_geometry,
-                 "shoes": shoe_meta}, indent=1))
+                 "shoes": shoe_meta, "persons": person_meta, "dogs": dog_meta}, indent=1))
         scene.clear()
         done = s - args.first_scene + 1
         print(f"scene {s}: {n_people} people, {len(shoes)} shoes | {done}/{args.num_scenes} "

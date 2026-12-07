@@ -1,0 +1,53 @@
+# Rendered passages for re-identification, v2 clothes only (2026-11-03), research question 4: reid_v1 plus the
+# counted trousers and the sock palette of reid_v2, nothing else (no shoe colour variants, no leg control). Same seed
+# as reid_v1, so test site k has the same cameras, passages, shoes and bodies as v1 test site k and only the clothes
+# differ: rendered for the test split only, to measure how much of crop D's lead over crop A in v1 came from the
+# random trousers and socks (one factor at a time). See configs/reid_v2.yaml for where the numbers come from.
+base: configs/v1_pilot9.yaml
+seed: 5000
+distractors:
+  moving: {categories: [], probability: 0.0}   # bicycles are not animated in passages
+walk:
+  fps: 30
+  speed_mps: [0.9, 1.7]
+  cadence_steps_per_s: [1.6, 2.1]
+  stance_fraction: [0.58, 0.64]
+  toe_off_deg: [20, 60]
+  heel_strike_deg: [-20, -5]
+  swing_lift_m: [0.04, 0.12]
+  foot_gap_m: [0.04, 0.09]
+  exposure_s: [0.004, 0.033]   # log-uniform per camera
+reid:
+  test_fraction: 0.3           # share of shoe models held out for the test split (no model in both)
+  split_seed: 0
+  identities_per_site: [6, 10]
+  passages_per_camera: 2
+  frames_per_passage: 5
+  min_window_s: 0.4            # the walker's feet must be in view at least this long
+  share_shoe_probability: 0.2  # identity wears the shoe model of an earlier identity of the site, other person
+  share_person_probability: 0.2   # identity is the person of an earlier identity of the site, other shoes
+  corridor:
+    distance_m: [0.6, 2.5]     # log-uniform per camera: centre of the walking corridor
+    width_m: 0.6               # per passage the walker is up to half this nearer or farther
+    crossing_probability: 0.7  # corridor across the view; otherwise towards or away from the camera
+    heading_jitter_deg: 12     # per passage
+  trousers:
+    styles: {wide_trousers: 0.49, slim_trousers: 0.49, shorts: 0.02}   # shorts 1 of 70; wide/slim as v1
+    jitter: {hue: 0.02, saturation: 0.2, value: 0.2}
+    colours:   # weight = passers-by counted; srgb = centre of the colour (jittered); fabrics = weaves to dye
+      jeans_light: {weight: 13, srgb: "#8ea9c8", fabrics: [denim_fabric_06]}
+      jeans_mid: {weight: 17, srgb: "#4f6a91", fabrics: [denim_fabric_06]}
+      jeans_dark: {weight: 9, srgb: "#27324a", fabrics: [denim_fabric_06]}
+      black: {weight: 11, srgb: "#1f1f22", fabrics: &plain [bi_stretch, caban, crepe_georgette, jersey_melange, jogging_melange, rough_linen, scuba_suede]}
+      light_neutral: {weight: 9, srgb: "#cfc3ab", fabrics: *plain}
+      grey: {weight: 4, srgb: "#7b7d80", fabrics: *plain}
+      brown_olive: {weight: 2, srgb: "#5c4e3a", fabrics: *plain}
+      other: {weight: 4, srgb: random}   # as v1: any fabric (patterns too) in any tint
+  socks:
+    jitter: {hue: 0.02, saturation: 0.2, value: 0.15}
+    colours:
+      black: {weight: 4, srgb: "#202022"}
+      white: {weight: 3, srgb: "#e8e6e1"}
+      grey: {weight: 2, srgb: "#8a8a8c"}
+      navy: {weight: 1, srgb: "#262d45"}
+      other: {weight: 1, srgb: random}

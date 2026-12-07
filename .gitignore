@@ -22,3 +22,4 @@ datasets/
 models/
 .cache/
 ._*
+eval/.venv-track/

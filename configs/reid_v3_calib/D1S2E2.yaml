@@ -1,0 +1,45 @@
+# Calibration grid point D1S2E2 of E5a: reid_v1 plus camera roles.
+# Smoke render only (4 train sites), never used for training. Generated, do not edit by hand.
+# Rendered passages for re-identification v1 (2026-11-02), research question 4: find the same shoe again at
+# another camera. World, people, shoes, distractors, camera and image effects of pilot 9 (generator-final) and
+# the gait of walk_v1; only what is needed for identities and camera pairs is new (section `reid`).
+# A site is one place with two fixed low cameras (A and B, say entrance and exit): each camera has its own
+# floor, light, pose and walking corridor, the same for every passage there, as in a real shop. Several
+# identities pass both cameras, so a gallery of one site shares its background and background cannot help.
+# Identity = a shoe model (left + right) worn by a person (trousers, socks, skin, body, gait). Some identities
+# deliberately share the shoe model or the person with another identity of the same site (hard cases, and the
+# control for crop D: does a model match the shoe or the trousers?).
+# Why the numbers: 5 frames per passage, as the real camera keeps a handful of frames per passage; corridor
+# 0.6-2.5 m from the camera, where real passers-by are (pilot 9 people 0.5-3 m); 2 passages per camera give
+# within-camera pairs too; 70% crossing as in pilot 9.
+base: configs/v1_pilot9.yaml
+seed: 5000
+distractors:
+  moving: {categories: [], probability: 0.0}   # bicycles are not animated in passages
+walk:
+  fps: 30
+  speed_mps: [0.9, 1.7]
+  cadence_steps_per_s: [1.6, 2.1]
+  stance_fraction: [0.58, 0.64]
+  toe_off_deg: [20, 60]
+  heel_strike_deg: [-20, -5]
+  swing_lift_m: [0.04, 0.12]
+  foot_gap_m: [0.04, 0.09]
+  exposure_s: [0.004, 0.033]   # log-uniform per camera
+reid:
+  test_fraction: 0.3           # share of shoe models held out for the test split (no model in both)
+  split_seed: 0
+  identities_per_site: [6, 10]
+  passages_per_camera: 2
+  frames_per_passage: 5
+  min_window_s: 0.4            # the walker's feet must be in view at least this long
+  share_shoe_probability: 0.2  # identity wears the shoe model of an earlier identity of the site, other person
+  share_person_probability: 0.2   # identity is the person of an earlier identity of the site, other shoes
+  corridor:
+    distance_m: [0.6, 2.5]     # log-uniform per camera: centre of the walking corridor
+    width_m: 0.6               # per passage the walker is up to half this nearer or farther
+    crossing_probability: 0.7  # corridor across the view; otherwise towards or away from the camera
+    heading_jitter_deg: 12     # per passage
+  camera_roles:
+    near: {distance_m: [0.5, 0.8], speed_mps: [0.5, 1.0], exposure_s: [0.003, 0.01], crossing_probability: 0.7}
+    walk_by: {distance_m: [1.2, 2.5], exposure_s: [0.01, 0.033], crossing_probability: 1.0}

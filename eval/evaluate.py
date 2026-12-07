@@ -329,6 +329,9 @@ def main():
     ap.add_argument("--dataset-name", help="FiftyOne dataset name (default: lowview-eval-<out dir name>)")
     ap.add_argument("--no-fiftyone", action="store_true", help="skip mAP and the FiftyOne dataset")
     ap.add_argument("--app", action="store_true", help="open the FiftyOne App afterwards")
+    ap.add_argument("--drop-dataset", action="store_true",
+                    help="delete the FiftyOne dataset after the report is written (saves ~1 GB per set; "
+                         "the report, slices and false positives stay; rerun without it to browse errors)")
     ap.add_argument("--ignore-label", action="append", default=[], metavar="LABEL",
                     help="also score boxes with this label as ignore regions, e.g. foot "
                          "(default: only 'ignore'; other labels count as objects)")
@@ -467,6 +470,9 @@ def main():
         import fiftyone as fo
         session = fo.launch_app(ds)
         session.wait()
+    elif args.drop_dataset and ds is not None:
+        ds.delete()
+        print(f"FiftyOne dataset {ds.name} deleted (--drop-dataset)")
 
 
 if __name__ == "__main__":

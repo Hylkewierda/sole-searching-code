@@ -1,0 +1,236 @@
+# Ablation v2 (2026-11-17, re-run DV2): pilot 9 with one factor removed: shoe model variety.
+# Every shoe is the same model (shoes.fixed.model); footwear types do not apply.
+# Everything else identical to configs/v1_pilot9.yaml.
+# Pilot 9 (2026-10-08): v1_pilot8.yaml with people at the distances of the real camera. Changes vs
+# pilot 8 are marked "pilot9".
+# Why: 21% of the labeled synthetic shoes were closer than 0.6 m; they produced 79 of the 82 boxes
+# wider or taller than 40% of the image (real pool: 1%) and, with the physical blur of pilot 7, wide
+# smears labeled as shoes -> very large boxes and boxes on the lower leg on real frames. From the real
+# box heights (median 0.10, 10-90% 0.055-0.20 of the image) people pass the real camera at about
+# 0.5-2 m. Measured on the training pool, not the test set.
+# (parent) Pilot 8 (2026-10-07): v1_pilot7.yaml + bicycles as unlabeled distractors, parked or riding across
+# the view with physical motion blur. Changes vs pilot 7 are marked "pilot8".
+# Why: in the error analysis of pilot 6 on the real camera-1 pool about a third of the real false
+# positives were bicycle wheels (mostly moving, smeared), plus a parked bicycle; the renders had no
+# bicycles at all. Riders with shoes on the pedals are a later, separate step.
+# (parent) Pilot 7 (2026-10-07): v1_pilot6.yaml + feet in motion. Changes vs pilot 6 are marked "pilot7".
+# Why: error analysis of pilot 6 on the real camera-1 pool (error_analysis_pool.py,
+# OWLv2 reference, never the test frames): recall 0.08 on tall boxes (foot in swing, toes down),
+# 0.36 on heavily smeared shoes (37% of all real shoes), 0.33 on very close shoes. The generator had
+# no foot in the air while walking and a blur length that did not depend on distance.
+# (parent) Pilot 6 (2026-10-06): v1.yaml (= pilot 3) with parameters matched to statistics measured on the
+# real camera-1 training pool (OWLv2 pseudo-labels, never the test frames; measure_domain.py).
+# Changes vs v1.yaml are marked "pilot6". Measured real vs pilot 3 (median): 53% vs 9% empty frames,
+# 1.75 vs 3.5 shoes per non-empty frame, shoe box bottom at 0.67 vs 0.55 of the image height,
+# aspect w/h 1.43 vs 1.21 (side views), whole-frame sharpness 49 vs 122, box sharpness 54 vs 172,
+# saturation 32 vs 54.
+# Generator v1: shoes in pairs with procedural legs, low camera, CC0 floors and HDRIs.
+# Every factor has `randomize`; when false it uses the fixed value in `fixed`,
+# so the ablation (research question 2) is one switch per run.
+seed: 0
+resolution: [640, 480]       # 4:3 like phone photos
+poses_per_scene: 2           # camera poses rendered per sampled scene
+render:
+  samples: 32
+  noise_threshold: 0.05
+
+shoes:
+  randomize: false           # ablation: always fixed.model
+  dirs: assets/shoes         # every subfolder is one model (GSO obj or Poly Haven glTF)
+  fixed: {model: ASICS_GELChallenger_9_Royal_BlueWhiteBlack}
+  # Toe direction is guessed as "the end opposite the highest point"; these models get it
+  # wrong (thong straps, a moccasin vamp) and are turned 180 degrees.
+  # Checked on a top-down lineup of all models, 2026-09-29.
+  flip_toe:
+    - Mens_Billfish_Slip_On_in_Coffee_nK6AJJAHOae
+    - REEF_BRAIDED_CUSHION
+    - REEF_ZENFUN
+  # Footwear types (generator/footwear_assets.csv; models not listed are closed shoes).
+  # Without `types` only the original GSO / Poly Haven shoes are used and every model is
+  # equally likely (the configs before 2026-10-01).
+  types: generator/footwear_assets.csv
+  type_weights: {closed: 0.6, flipflop: 0.12, slide: 0.12, sandal: 0.1, slipper: 0.06}
+  objaverse_length_m: 0.27   # Objaverse models have no real scale; per-model length_m wins
+  exclude:                   # rejected in the footwear audit (scripts/audit_footwear.py, 2026-10-01)
+    - 16dbce6f08404f4d8b2ceea9eeb689ce   # crocs: broken scale/texture
+    - 29415280edd646c58a58af50dad35e86   # flip-flop: straps only
+    - 4ca15b1ecfc7488aa1eee308c2167641   # slide: flat plane
+    - 6fa3f6a894d942b6beabd6ae139ac835   # flip-flop: flat strip
+    - 70db1c37b96c4c50811b68a446c0de01   # crocs: broken
+    - abf6b5e69ff443b6a7a5d94402403e86   # closed: black box
+    - bb7a3b0f97fd4eb88d835c767bf91394   # slide: scan debris
+    - d88f4a32eaf44c2594b20aa45dc5b79b   # slide: broken scan
+    - defdcd74b39c4c0ebc0fbfcb19fdb474   # sandal: degenerate
+    - e7554c25e05a47f7b1dda39c48ae2a06   # flip-flop: broken sole
+    - ec7db4ed503a42edb31aa8184db6094c   # flip-flop: pair that does not split
+    - 91d1a4eccefa4bcbbd72292c8a509cc9   # slide: pair that does not split
+    - af3c587256c146baa928c71ffe9eff77   # sandal: not a sandal (boot-like shell)
+    - e477bd0455964257b9c4a4405f5e4769   # slide: lies on its side in the file
+    - b8c4731778b14ff7ba3a4c6f0f8054c1   # slide: noisy scan
+    - 50b7cf68173541c1a16b0dfaf39911af   # slipper: crumpled scan
+  loose:                     # pairs nobody wears: by a door, at the beach
+    probability: 0.25        # per scene
+    count: [1, 2]
+    distance_m: [0.5, 3.0]   # pilot9: was 0.3; log-uniform, like people
+    neat_probability: 0.6    # side by side; otherwise kicked apart, some on their side
+    type_weights: {closed: 0.2, flipflop: 0.3, slide: 0.3, sandal: 0.1, slipper: 0.1}
+
+people:
+  count_weights: [0.35, 0.45, 0.12, 0.05, 0.03]   # pilot6: more empty frames, mostly one person
+  pairs: true                # false: single shoes at random spots, no legs
+  stances: {standing: 0.35, walking: 0.50, lifted: 0.15}
+  distance_m: [0.5, 3.0]     # pilot9: was 0.25; from the camera to a person's feet
+  distance_sampling: log_uniform   # uniform made 67% of shoes small in the 500-image pilot
+  bearing_margin: 1.2        # >1 lets people stand partly outside the field of view
+  crossing_probability: 0.7  # pilot6: most people walk across the view (side views)
+  crossing_jitter_deg: 20
+  swing:                     # pilot7: walking people have one foot in the air, toes down after push-off
+    probability: 0.7
+    height_m: [0.03, 0.15]   # sole above the ground
+    pitch_deg: [20, 70]      # heel up around the toe
+    along_stride: [-0.3, 0.2]   # position along the stride, relative to the person's centre
+
+legs:
+  enabled: true
+  geometry: articulated     # legacy = original cones + box; articulated = shaped people
+  bare_feet: true           # articulated only: open footwear gets a bare foot with toes, no sock
+  styles: {wide_trousers: 0.4, slim_trousers: 0.4, shorts: 0.2}
+  tint_strength: [0.0, 0.8]  # how far fabric colour is pulled to a random colour
+  articulated:
+    # Full-randomization config: every factor varies. For the ablation set randomize: false
+    # (uses fixed) or enabled: false (removes the effect).
+    knee_bend_m: {enabled: true, randomize: true, fixed: 0.085, range: [0.04, 0.12]}
+    hem_overlap_m: {enabled: true, randomize: true, fixed: 0.012, range: [0.0, 0.025]}
+    fold_amplitude_m: {enabled: true, randomize: true, fixed: 0.003, range: [0.001, 0.005]}
+    fold_phase_rad: {enabled: true, randomize: true, fixed: 0.0, range: [0.0, 6.283185307179586]}
+    sock_height_m: {enabled: true, randomize: true, fixed: 0.14, range: [0.06, 0.18]}
+    sock_color: random       # or fixed linear RGB, e.g. [0.72, 0.72, 0.69]
+    rounded_torso: true      # false = original box, also disables upper_body
+    upper_body: true         # adds deterministic head, sleeves and hands
+
+floor:
+  randomize: true
+  dir: assets/floors
+  tile_m: [0.8, 2.5]         # real-world size of one texture repeat
+  fixed: {texture: null, tile_m: 1.5}   # null = first texture in dir
+
+lighting:
+  randomize: true
+  dir: assets/hdris
+  strength: [0.4, 2.0]
+  sun_probability: 0.5       # adds hard shadows
+  sun_energy: [1.0, 6.0]
+  sun_elevation_deg: [10, 70]
+  fixed: {hdri: null, strength: 1.0}   # null = first HDRI in dir, no sun
+
+camera:
+  randomize: true
+  height_m: [0.05, 0.20]    # pilot6
+  pitch_deg: [-5, 8]         # pilot6: about level; 0 = horizontal, positive = looking down
+  roll_deg: [-4, 4]
+  hfov_deg: [60, 80]         # phone main cameras are about 65-75 degrees
+  fixed: {height_m: 0.10, pitch_deg: 5, roll_deg: 0, hfov_deg: 70}
+
+distractors:
+  enabled: true
+  # primitives = random cubes/cylinders/spheres/cones (the original v1, also used by
+  # configs without `mode`); assets = real models from generator/fetch_distractors.py
+  # (Objaverse CC-BY animals and litter, Poly Haven CC0 street objects) plus
+  # procedural leaves. Hard negatives: they never get a label but do occlude shoes.
+  mode: assets
+  count: [0, 6]
+  size_m: [0.05, 0.5]        # primitives only
+  distance_m: [0.4, 4.0]     # not closer: near distractors blocked the whole view
+  min_gap_m: 0.3             # assets only: minimum distance to a person's feet
+  dir: assets/distractors
+  max_faces: 80000           # heavier scans are decimated when loaded
+  # Rejected in the audit render (scripts/audit_distractors.py, 2026-09-30):
+  # cartoon/toy styles, statues on a base, low-poly shapes, wrongly oriented scans.
+  exclude:
+    - 057dd0154cbc47549c73a092aa15199e   # dog: cartoon
+    - 1100336a3ab94d478e41e3136429cae4   # dog: floating pose
+    - 4ea3bf9b3f9c4d9ab5ce7f314df1ac9e   # dog: flat scan
+    - 6585a241d8bb43b69c840329a27b8a41   # dog: rotated
+    - f2bd49e39a864c889c5d6836ae8610b1   # dog: plastic toy look
+    - 3b3e36070dbc49059348a8d8f7e61d2a   # cat: statue on base
+    - 8745efe2cfc2425491cbd8a1aa5cc945   # cat: flat cartoon
+    - 93d7c9a0f0ba45eeb16897931d636720   # cat: toy
+    - a503ae2a7bdd43ada7f3bea3ae0a523f   # cat: distorted
+    - b5d4e86964954a7d988ab1fb601aca91   # cat: low-poly
+    - dfb4fd38aed142f9a547dfc9bdcb599f   # cat: ceramic statue
+    - 58a43c584b144a7b94dd3214c0f32755   # bird: cartoon
+    - 7b728da935a34c3c979a91e6b1c70a31   # bird: stylised
+    - adc573b9e44448448f63eacd0dbdbd7f   # rodent: sculpt
+    - f47fd7f41b0943359a9c7683d9bd600f   # rodent: low-poly blob
+    - 0d4169812bd34eb29b7b6f17939841c0   # bag: shapeless blob
+    - 6b352cc716e74d05a530b28f0aaa492b   # bag: sculpture
+    # pilot8: rejected in the bicycle audit (output/bicycle_audit, 2026-10-07)
+    - 015777939fc3429ba4b5343be9d51ffa   # bicycle: untextured white, tilted
+    - 12386167acf940c7ad2b548293f01b0d   # bicycle: broken, deformed wheels
+    - 62ee76119f1c4524824edc80e2e5834e   # bicycle: ramp and stand included
+    - 6ff55560e82c47b98804d0ca3843f7ba   # bicycle: untextured white
+    - 75de632d4300496cae0d01c5ad4d8d6a   # bicycle: untextured white
+    - 78c531b540c84e9db17e095dd4dbe9a6   # bicycle: broken material (black)
+    - 9894ad05cba6453383ca1a1f907d5bae   # bicycle: base plate
+    - b13f9b0f47d94b17884c995ce4e3ccc2   # bicycle: inside a dome
+    - c6cce8ec55634a0390055d0526029f1b   # bicycle: odd one-wheeled model
+    - de5b245bdc464756864fda7754fcfffc   # bicycle: untextured white
+    - e202323db0264ef7b1bc278ff73bfed0   # bicycle: broken material (black)
+    - e624f969b87f496db6fe555ddbaf1691   # bicycle: scene with props
+    - ee3b649aa5ad4cda9580dc3f4a32bba9   # bicycle: on a stage
+    - ee74fcdacb694abfb444cbcc5954526a   # bicycle: wheels without frame
+  category_weights: {dog: 1.0, cat: 1.0, bird: 0.8, rodent: 0.3, bag: 1.0, paper: 1.0,
+                     litter: 1.5, street: 1.0, debris: 0.3, leaf: 1.5,
+                     bicycle: 2.5}   # pilot8
+  size_range_m:              # longest dimension of the model (tail/wings included)
+    dog: [0.45, 1.1]
+    cat: [0.4, 0.7]
+    bird: [0.25, 0.4]
+    rodent: [0.15, 0.35]
+    bag: [0.25, 0.7]
+    paper: [0.2, 0.6]
+    litter: [0.06, 0.35]
+    street: [0.15, 0.6]
+    debris: [0.2, 0.5]
+    leaf: [0.04, 0.14]
+    bicycle: [1.1, 1.9]      # pilot8: children's to adult bicycles
+  leaves_per_cluster: [1, 8]
+  moving:                    # pilot8: riding across the view, blurred like walking people
+    categories: [bicycle]
+    probability: 0.6
+    speed_mps: [2.5, 7.0]
+    heading_jitter_deg: 10
+  airborne:                  # "blowing past": lifted and tumbled instead of lying flat
+    categories: [paper, bag, leaf, litter]
+    probability: 0.35
+    height_m: [0.02, 0.5]
+  occluders:                 # assets only: placed on the line of sight to a shoe
+    probability: 0.5         # per scene
+    count: [1, 2]
+    shoe_distance_m: [0.6, 3.0]    # target shoes at this distance from the camera
+    fraction: [0.4, 0.85]          # where on the camera->shoe line
+    min_camera_distance_m: 0.25
+    lateral_shift: [-0.5, 0.5]     # times the occluder size: full vs partial cover
+    category_weights: {cat: 2.0, dog: 1.5, bird: 1.0, rodent: 0.5, bag: 1.0, paper: 1.0,
+                       litter: 0.5, leaf: 1.5}
+
+effects:
+  enabled: true
+  motion_blur_probability: 0.0   # pilot6: whole-frame blur replaced by blur of walking people only
+  motion_blur_px: [3, 15]
+  person_motion_blur:        # pilot7: physical length = speed x exposure x focal px / distance
+    mode: physical
+    probability: 0.85
+    speed_mps: [0.9, 1.8]      # walking body; cyclists come later
+    exposure_s: [0.01, 0.05]   # log-uniform; small cameras use long shutters in dull light
+    swing_speed_factor: [1.8, 3.0]   # swing foot vs body; the stance foot stays sharp
+    angle_jitter_deg: 8
+    max_px: 160
+  defocus_sigma: [0.5, 1.5]      # pilot6: soft camera
+  desaturate: [0.0, 0.5]         # pilot6
+  noise_sigma: [0, 6]
+  jpeg_quality: [60, 95]
+
+labels:
+  min_box_px: 6              # smaller visible boxes are not labeled
+  min_visible_px: 30

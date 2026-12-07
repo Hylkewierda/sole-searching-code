@@ -33,7 +33,7 @@ only = [c for c in os.environ.get("AUDIT_CATEGORIES", "").split(",") if c]
 
 bproc.init()
 bproc.renderer.set_max_amount_of_samples(16)
-models = load_distractor_models(REPO / cfg["dir"],
+models = load_distractor_models(paths.data_path(cfg["dir"]) if cfg["dir"].startswith("assets") else REPO / cfg["dir"],
                                 [c for c in cfg["category_weights"] if c != "leaf" and (not only or c in only)],
                                 cfg.get("max_faces", 80000))
 hdri = sorted((paths.ASSETS / "hdris").glob("*.hdr"))[0]

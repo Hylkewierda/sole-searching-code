@@ -254,5 +254,5 @@ def add_occluders(scene, rng, cfg, models, shoes, plain_material):
         ob["category_id"] = 0
         scene.track(ob)
         placed.append({"category": cat, "id": tmpl["asset_id"], "size_m": round(size, 3), "airborne": airborne,
-                       "distance_m": round(d, 2), "role": "occluder", "target": shoe["name"]})
+                       "distance_m": round(d, 2), "role": "occluder", "target": shoe["name"], "name": ob.name})
     return placed
