@@ -23,7 +23,7 @@ models on disk gives different scenes.
 | Folder | Contents |
 |---|---|
 | `generator/` | Blender scenes (BlenderProc): `scene_v1.py` detection images, `scene_pairs.py` re-identification passages, `scene_walk.py` walking sequences, `render_cutouts.py` shoes for Flying Shoes, `fetch_*.py` asset downloads |
-| `configs/` | one YAML file per generator version; every randomisation factor is a switch. `v1_pilot*.yaml` are the pilots, `ablation/p9_*.yaml` the variants of sub-question 1b, `reid_*.yaml` the rendered passages |
+| `configs/` | one YAML file per generator version; every randomisation factor is a switch. `v1_pilot*.yaml` are the pilots, `ablation/p9_*.yaml` the variants of sub-question 1b (and `p9_crowd_visor*.yaml` the renders with the privacy visor), `reid_*.yaml` the rendered passages |
 | `assets/` | asset list with source and licence (`assets.csv`); the asset files themselves are downloaded, not committed |
 | `train/` | assembly of training sets and YOLO26n training with checkpoint selection on real validation days |
 | `eval/` | mAP50 per test set, two-level bootstrap (seeds and test frames), curves |
@@ -48,6 +48,7 @@ the thesis.
 | Sub-question 2b: the share of renders at a fixed size | `runs/v2_dv3a.sh`, `runs/v2_dv3a_eval.sh` |
 | Sub-question 3: re-identification on renders | `runs/render_reid_v*.sh`, `runs/reid_v1_methods.sh`, `runs/reid_v2_methods.sh` |
 | Sub-question 3: re-identification at the store | `runs/reid_store.sh`, `runs/reid_real_pairs.sh` |
+| Lower-body boxes with the privacy visor (Appendix D.4) | `runs/visor_render.sh`, `runs/v2_person_curve.sh`, `runs/run_mix20k.sh`, `train/build_person_sets.py`, `eval/person_eval.py` |
 | Side results (appendix) | `runs/final_p9_scaling*.sh`, `runs/reid_sites_*.sh`, `runs/reid_v3_*.sh`, `runs/objectron_*.sh` |
 
 ## Setup

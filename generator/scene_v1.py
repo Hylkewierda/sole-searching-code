@@ -38,6 +38,7 @@ sys.path.insert(0, str(REPO))
 import paths   # DATA_ROOT: assets are read from and renders written to the share, never the local disk
 from people_geometry import build_person
 from distractor_models import _import_joined, add_asset_distractors, add_occluders, load_distractor_models
+from visor import apply_visor, mask_instances, row_share, sample_visor
 
 SHOE_CATEGORY = 1
 FLOOR_SIZE_M = 40.0
@@ -1296,6 +1297,11 @@ def main():
                 if pc.get("crossing_probability", 0.0) > 0 and rng.random() < pc["crossing_probability"]:
                     # walking across the view (as past a camera next to a pavement): heading along +-X
                     heading = rng.choice([0.0, math.pi]) + math.radians(rng.normal(0, pc.get("crossing_jitter_deg", 20)))
+                elif pc.get("toward_probability", 0.0) > 0 and rng.random() < pc["toward_probability"]:
+                    # walking straight toward or away from the camera (front and back views of the legs):
+                    # heading along the line from the person to the camera, either way
+                    heading = (math.atan2(-center[1], -center[0]) + rng.choice([0.0, math.pi])
+                               + math.radians(rng.normal(0, pc.get("toward_jitter_deg", 20))))
                 else:
                     heading = uniform(rng, [0, 2 * math.pi])
                 first = len(scene.objects)
@@ -1401,7 +1407,16 @@ def main():
                                                  rng, cfg["effects"], np.array(cam2world)[:3, 3], K[0, 0])
             colors, moved = mover_motion_blur(colors, inst_map, by_name, scene.movers, rng, cfg["effects"],
                                               np.array(cam2world)[:3, 3], K[0, 0])
+            # privacy visor over the lens (effects.visor): own random stream, so scenes and all other effects
+            # stay identical to the same config without a visor
+            visor_p = sample_visor(np.random.default_rng([cfg["seed"], s, k, 3001]), cfg["effects"].get("visor"))
+            if visor_p:
+                share = row_share(height, K[1, 1], K[1, 2], visor_p)
+                colors, visor_info = apply_visor(colors, share, visor_p)
             rgb, fx = apply_effects(colors, rng, cfg["effects"])
+            if visor_p:
+                fx["visor"] = visor_info
+                inst_map = mask_instances(inst_map, share, visor_p["min_share"])   # labels: visible part only
             if cycles_blur:
                 blurred = cycles_info
             fx["person_motion_blur"] = {str(i): b for i, b in blurred.items()}

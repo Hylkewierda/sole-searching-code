@@ -1,4 +1,4 @@
-# Variant v2 (2026-11-18, final round): pilot 9 with crowds added, not a factor removed.
+# Variant v2 (2026-11-18, re-run DV2): pilot 9 with crowds added, not a factor removed.
 # Up to 10 people (10 pairs) per scene instead of 4, so the detector sees many shoes side by side and behind each
 # other, as at a busy entrance. 0 people 15%, 1-2 people 30%, 3-10 people 55%. Everything else as configs/v1_pilot9.yaml.
 # Pilot 9 (2026-10-08): v1_pilot8.yaml with people at the distances of the real camera. Changes vs
